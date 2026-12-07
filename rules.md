@@ -106,9 +106,10 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Le barillet est vide.
 
 ### Hitman
+- **Passif :** Dégage toutes ses armes équipées lorsqu'il élimine un ennemi et gagne une action **(Maximum 1 fois par tour)**.
 - **Action spéciale (au choix) :**
   - Recharge 2 armes équipées.
-  - Attaque avec chacune des armes équipées sans engager les armes utilisées.
+  - Attaque avec chacune des armes équipées.
 
 ### Leader
 - **Passif :** Peut toujours dépenser une action pour donner une action à un allié adjacent.
@@ -122,23 +123,36 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 ### Professional Pitcher
 - **Action spéciale :**
   - Équipe jusqu'à un objet dans 2 mains libres.
-  - Lance un objet avec une portée accrue de `1 + (LCK // 3)` cases.
+  - Lance un objet avec une portée accrue de `2 + (STR // 3)` cases.
 
 ### Rogue
-- **Condition :** Ne pas être engagé et ne pas avoir l'aggro.
+- **Passif :** N'est engagé uniquement à la fin du tour s'il reste adjacent à un ennemi attaqué.
+- **Condition :** Ne pas être engagé.
 - **Action spéciale :**
   - Se déplace de `2 + (END // 4)` cases vers un ennemi immédiatement.
   - Attaque un ennemi à portée avec une arme de corps à corps et assure un coup critique si l'attaque touche.
+  - Dégage l'arme utilisée s'il n'avait pas l'aggro avant d'activer son action spéciale.
 
 ### Rummager
 - **Passif :** Hors combat, peut faire l'action de fouiller jusqu'à `1 + (LCK // 2)` fois entre chaque repos court au lieu d'une seule.
-- **Action spéciale (au choix) :**
-  - Fait l'action de fouiller durant le combat à condition d'être à couvert.
-  - Fabrique une grenade improvisée : coûte `10 - (INT // 3)` balles et inflige autant de dégâts qu'une dynamite standard.
+- **Condition :** être à couvert
+- **Action spéciale :**
+  - Fait l'action de fouiller durant le combat
+  - Fabrique et équipe une grenade improvisée dans une main libre : coûte `10 - (INT // 3)` balles et inflige autant de dégâts qu'une dynamite standard.
 
 ### Sniper
-- **Condition :** Ne pas être engagé et ne pas avoir l'aggro.
-- **Action spéciale :** Attaque avec une arme à un coup (*Single shot*) avec un bonus de précision temporaire de `1 + (PER // 4)` pour l'attaque et assure un coup critique si l'attaque touche.
+- **Condition :** Ne pas être engagé par un ennemi.
+- **Action spéciale :**
+  - Attaque avec une arme à un coup (*Single shot*) avec un bonus de précision temporaire de `1 + (PER // 4)` pour l'attaque et assure un coup critique si l'attaque touche.
+  - Recharge et Dégage l'arme utilisée s'il n'avait pas l'aggro avant d'activer son action spéciale.
+
+### Soldier
+- **Passif :** Hors combat, durant un repos (court ou long), permet de greffer une arme de corps à corps (1 main) de l'inventaire ou un lance-grenade sur une arme à distance à 2 mains. Cette arme est ainsi **modifiée** (autant d'armes modifiées dans l'inventaire que souhaité ; une greffe peut remplacer l'existante). Un lance-grenade n'accepte qu'un seul type d'explosif (choisi à la fabrication).
+- **Condition :** Avoir une arme modifiée équipée.
+- **Action spéciale :** Attaque avec l'arme modifiée, puis enchaîne au choix avec l'une de ces options :
+  - Attaque avec l'arme greffée et engage l'arme greffée
+  - Lance l'explosif chargé.
+  - Charge le lance-grenade avec un explosif de l'inventaire.
 
 ### Spy
 - **Action spéciale :**
@@ -153,40 +167,43 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 
 | Talent | Effet |
 | :--- | :--- |
-| **Retaliator** | La première fois qu'un joueur se fait attaquer par un ennemi engagé, il peut effectuer une contre-attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
-| **Opportunist** | Lorsqu'un ennemi se désengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
-| **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. |
-| **Strategist** | S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas déjà de point d'action supplémentaire ce tour-ci, il gagne 2 points d'action supplémentaires au prochain tour. |
-| **Fast Fingers** | Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite immédiatement. |
-| **Eagle Eye** | Les attaques à 5 cases de distance ou plus ont `+ 2 + (PER // 3)` de précision et rendent l'ennemi atteint **déstabilisé**. |
-| **Rocket Scientist** | Augmente le rayon d'impact des explosifs de `INT // 6`. Le joueur et ses alliés sont immunisés aux explosifs durant le tour du joueur. Reçoit le double d'explosifs lorsqu'il en obtient. |
-| **Short Sighted** | Les armes à distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi avec une arme à distance dans un rayon de `2 + (PER // 4)` cases ou moins, il peut attaquer immédiatement une cible à portée. |
-| **Loot Goblin** | Permet d'effectuer un pillage `1 + (LCK // 4)` fois supplémentaire lors d'un pillage. |
-| **Party Animal** | Les bonus des boissons et drogues consommées ou offertes à un allié sont doublés. Reçoit le double lorsqu'une boisson ou drogue est obtenue. |
-| **Overconfident** | Permet de porter n'importe quelle arme dans une seule main. Si l'arme nécessite normalement 2 mains, sa précision est réduite de `3 - (PER // 4)`. |
-| **Skillful** | Lorsqu'il attaque avec une arme, inflige `1 + (LCK // 3)` dégâts supplémentaires sur sa prochaine attaque avec un type d'arme encore inutilisé ce tour-ci (corps à corps, à distance, explosifs). Peut ensuite, au coût d'une action, déséquiper une arme en main pour équiper une autre arme ou un explosif du dernier type inutilisé ce tour-ci. |
+| **Acrobat** | Les armes corps à corps ont une portée accrue de 1 case. |
 | **Clumsy** | Lorsqu'un jet de dé fait rater la cible et que le résultat du dé est pair, obtient `1 + (LCK // 4)` relances (jusqu'au maximum de relances). |
-| **Sleight of Hands** | Peut déséquiper et équiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge immédiatement au coût d'une action. |
+| **Eagle Eye** | Les attaques à 5 cases de distance ou plus ont `+ 2 + (PER // 3)` de précision et rendent l'ennemi atteint **déstabilisé**. |
+| **Fast Fingers** | Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite immédiatement. |
 | **Informant** | Lorsqu'un allié devient adjacent au joueur durant le tour de ce dernier, l'allié gagne `1 + (CHR // 6)` points de mouvement supplémentaires au prochain tour et inflige `1 + (CHR // 3)` dégâts supplémentaires sur sa prochaine attaque. **Maximum 1 buff de l'Informant par joueur.** |
-| **Silent** | Lorsque le joueur perd l'aggro, la première attaque suivante inflige le double de dégâts. |
-| **Secourist** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
+| **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. |
+| **Loot Goblin** | Permet d'effectuer un pillage `1 + (LCK // 4)` fois supplémentaire lors d'un pillage. Obtient le double du butin à la fin du combat |
 | **Lucky Bastard** | Augmente de `1 + (LCK // 6)` le nombre de faces du dé provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). |
+| **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. |
+| **Opportunist** | Lorsqu'un ennemi se désengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
+| **Overconfident** | Permet de porter n'importe quelle arme dans une seule main. Si l'arme nécessite normalement 2 mains, sa précision est réduite de `3 - (PER // 4)`. |
+| **Party Animal** | Les bonus des boissons et drogues consommées ou offertes à un allié sont doublés. Reçoit le double lorsqu'une boisson ou drogue est obtenue. |
 | **Quick Pocket** | Obtient une main supplémentaire utilisable exclusivement pour lancer des objets ou équiper un explosif (pas d'arme). Permet d'effectuer gratuitement jusqu'à **1 action par tour** parmi : utiliser un consommable sur soi-même, utiliser un consommable sur un allié adjacent, ou donner un objet à un allié adjacent. |
+| **Resilient** | Lorsque le joueur se fait infliger des dégats, il peut immédiatemment perdre l'aggro et ne plus être engagé par l'ennemi ayant infliger les dégats. |
+| **Retaliator** | La première fois qu'un joueur se fait attaquer par un ennemi engagé, il peut effectuer une contre-attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
+| **Rocket Scientist** | Augmente le rayon d'impact des explosifs de `LCK // 4 - LCK // 8`. Le joueur et ses alliés sont immunisés aux explosifs durant le tour du joueur. Reçoit le double d'explosifs lorsqu'il en obtient. |
+| **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
+| **Short Sighted** | Les armes à distance à 2 mains peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance, il peut attaquer immédiatement autre une cible à portée. |
+| **Silent** | Lorsque le joueur n'a pas l'aggro, la première attaque silencieuse du tour inflige le double de dégâts. |
+| **Skillful** | Lorsque 2 type d'armes différents (corps à corps, à distance, explosifs, main vide) sont équipés, peut au coût d'une action et une relance, attaquer avec une arme à 1 main de l'inventaire ou lancer un objet/explosif de l'inventaire. |
+| **Sleight of Hands** | Peut déséquiper et équiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge immédiatement au coût d'une action. |
+| **Strategist** | S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas déjà de point d'action supplémentaire ce tour-ci, il gagne 2 points d'action supplémentaires au prochain tour. |
 
 ---
 
 # Règles
 
-## Lexique et règles implicites
+## Lexique et règles additionnelles
 
 - **Adjacence :** Deux entités ou cases sont considérées comme **adjacentes** si elles se touchent orthogonalement (haut, bas, gauche, droite) (soit les 8 cases entourant une case sur la grille).
 - **Engager une arme :** Consiste à *tap* (tourner/incliner) la carte correspondant à la main qui tient l'arme.
-- **Engagement d'ennemi :** Être adjacent à l'ennemi et s'être fait attaquer par cet ennemi au moins une fois.
+- **Engagement d'ennemi :** Être adjacent à l'ennemi et s'être fait attaquer par cet ennemi au moins une fois ou immédiatemment après avoir attaquer un ennemi adjacent.
 - **Équipement en main :** Une seule arme équipée par main.
 - **Attaque de mêlée :** Toujours silencieuse.
 - **Arme à distance :** Ne peut pas taper en mêlée (sauf exceptions explicitement prévues).
 - **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case. Les joueurs peuvent tirer à travers d'autres joueurs, mais pas à travers les ennemis.
-- **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. Un allié stabilisé revient avec 1 point de vie.
+- **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
 - **Vente d'objets :** Valeur de revente de base = Coût de l'objet // 2.
 - **Ammo pack :** Boîte de balles diverses (munitions variées).
@@ -202,9 +219,9 @@ Le DM choisit la caractéristique testée et la difficulté. Le résultat minima
 
 | Difficulté | Minimum requis de base | Formule avec caractéristique |
 | :--- | :---: | :--- |
-| **Facile** | 6 | `6 - (Carac // 4)` |
-| **Moyen** | 11 | `11 - (Carac // 4)` |
-| **Difficile** | 16 | `16 - (Carac // 4)` |
+| **Facile** | 6 | `6 - (Caractéristique // 4)` |
+| **Moyen** | 11 | `11 - (Caractéristique // 4)` |
+| **Difficile** | 16 | `16 - (Caractéristique // 4)` |
 | **Impossible** | 20 | 20 (non réductible) |
 
 *Exemple :* Un test de Force (difficulté Moyenne) avec 6 en Force demande `11 - (6 // 4) = 11 - 1 = 10`.
@@ -223,9 +240,9 @@ Durant un repos, un joueur peut :
 
 ### Fouiller
 
-Lancer un **d10** pour ajouter des objets à l'inventaire :
+Lancer un **d8** pour ajouter des objets à l'inventaire :
 
-| d10 | Objets obtenus |
+| d8 | Objets obtenus |
 | :---: | :--- |
 | **1** | 2 Balles standards |
 | **2** | 4 Balles standards |
@@ -268,17 +285,16 @@ Lancer un **d10** pour ajouter des objets à l'inventaire :
 - **Armes à distance :** Ne peuvent pas atteindre les cibles adjacentes (sauf exception).
 - **Arme de corps à corps :** Précision accrue de +2.
 
-##### Portée (*Range*) et *Over range*
+##### Portée (*Range*)
 
-| Type / Arme | Portée standard | *Over range* |
-| :--- | :--- | :--- |
-| **Pistolet** | 5 cases | +1 case : précision nécessaire +5 |
-| **Shotgun** | 2 cases *(peut être utilisé en mêlée / cohésion)* | +2 cases : précision nécessaire +8 |
-| **Mêlée** | 1 case | +3 cases : Impossible |
-| **Rifle** | 9 cases | — |
-| **Crossbow** | 6 cases | — |
-| **Scope** | Infinie | — |
-| **Lancer** | 4 cases + modificateur de Force | *Over range* ne s'applique pas |
+| Type / Arme | Portée |
+| :--- | :--- |
+| **Pistolet** | 5 cases |
+| **Shotgun** | 3 cases |
+| **Mêlée** | 1 case |
+| **Rifle** | 9 cases |
+| **Crossbow** | 6 cases |
+| **Lancer** | 4 cases |
 
 ##### Coup critique et dégâts
 - **Coup critique :** Double les dégâts infligés de l'attaque en cours.
@@ -293,7 +309,7 @@ Lancer un **d10** pour ajouter des objets à l'inventaire :
 ##### Aggro
 Un joueur gagne le statut d'**aggro** si :
 - Il attaque avec une arme (non silencieuse).
-- Il attaque en étant engagé.
+- Il attaque un ennemi adjacent.
 - Il se déplace de **3 cases ou plus**.
 
 Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a.
@@ -332,11 +348,15 @@ Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a
 - Lance un objet équipé à une portée de 4 cases. Si c'est un consommable lancé sur un allié, celui-ci gagne directement ses effets.
 
 #### 12. Perdre l'aggro
+**Condition :** Ne pas être engagé
 - Fait perdre le statut d'aggro au joueur.
 
 #### 13. Action contextuelle
 - Action créative à la discrétion du DM.
 
+### Phase de fin de tour
+
+- Perd les malus actifs du tour
 ---
 
 ## Butin (*Loot*)
