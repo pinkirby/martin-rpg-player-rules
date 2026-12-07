@@ -70,6 +70,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Force les ennemis à `1 + (CHR // 3)` cases ou moins de distance d'engager le Bouncer si possible.
 
 ### Boxer
+- **Passif :** les poings inflige `1 + (STR // 6)` dégats.
 - **Condition :** Avoir les deux mains vides.
 - **Action spéciale :** Attaque une même cible avec une précision réduite de 2 jusqu'à ce qu'une des conditions suivantes soit vérifiée :
   - `2 + (STR // 2)` attaques ont été faites.
@@ -172,7 +173,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Eagle Eye** | Les attaques à 5 cases de distance ou plus ont `+ 2 + (PER // 3)` de précision et rendent l'ennemi atteint **déstabilisé**. |
 | **Fast Fingers** | Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite immédiatement. |
 | **Informant** | Lorsqu'un allié devient adjacent au joueur durant le tour de ce dernier, l'allié gagne `1 + (CHR // 6)` points de mouvement supplémentaires au prochain tour et inflige `1 + (CHR // 3)` dégâts supplémentaires sur sa prochaine attaque. **Maximum 1 buff de l'Informant par joueur.** |
-| **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. |
+| **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. Avoir toutes les mains vides donne `1 + (END // 4)` points mouvements supplémentaires pour le tour (doit avoir les mains vide durant le déplacement) |
 | **Loot Goblin** | Permet d'effectuer un pillage `1 + (LCK // 4)` fois supplémentaire lors d'un pillage. Obtient le double du butin à la fin du combat |
 | **Lucky Bastard** | Augmente de `1 + (LCK // 6)` le nombre de faces du dé provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). |
 | **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. |
@@ -184,7 +185,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Retaliator** | La première fois qu'un joueur se fait attaquer par un ennemi engagé, il peut effectuer une contre-attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
 | **Rocket Scientist** | Augmente le rayon d'impact des explosifs de `LCK // 4 - LCK // 8`. Le joueur et ses alliés sont immunisés aux explosifs durant le tour du joueur. Reçoit le double d'explosifs lorsqu'il en obtient. |
 | **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
-| **Short Sighted** | Les armes à distance à 2 mains peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance, il peut attaquer immédiatement autre une cible à portée. |
+| **Short Sighted** | Les armes à distance à 2 mains peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance, il peut attaquer immédiatement autre une cible à portée avec la même arme. |
 | **Silent** | Lorsque le joueur n'a pas l'aggro, la première attaque silencieuse du tour inflige le double de dégâts. |
 | **Skillful** | Lorsque 2 type d'armes différents (corps à corps, à distance, explosifs, main vide) sont équipés, peut au coût d'une action et une relance, attaquer avec une arme à 1 main de l'inventaire ou lancer un objet/explosif de l'inventaire. |
 | **Sleight of Hands** | Peut déséquiper et équiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge immédiatement au coût d'une action. |
