@@ -66,8 +66,9 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 
 ### Bouncer
 - **Action spéciale :**
-  - Réduit de `1 + (END // 4)` les dégâts infligés par les ennemis jusqu'au prochain tour du joueur.
-  - Force les ennemis à `1 + (CHR // 3)` cases ou moins de distance d'engager le Bouncer si possible.
+  - Réduit de `(END // 4)` les dégâts infligés par les ennemis jusqu'au prochain tour du joueur.
+  - Déstabilise les ennemis dans un rayon de `1 + (CHR // 3)` cases.
+  - Force les ennemis dans un rayon de `1 + (CHR // 3)`  d'engager le Bouncer si possible.
 
 ### Boxer
 - **Passif :** les poings inflige `1 + (STR // 6)` dégats.
