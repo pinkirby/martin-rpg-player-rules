@@ -201,8 +201,8 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Engagement d'ennemi :** Être adjacent à l'ennemi et s'être fait attaquer par cet ennemi au moins une fois ou immédiatemment après avoir attaquer un ennemi adjacent.
 - **Équipement en main :** Une seule arme équipée par main.
 - **Attaque de mêlée :** Toujours silencieuse.
-- **Arme à distance :** Ne peut pas taper en mêlée (sauf exceptions explicitement prévues).
-- **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case. Les joueurs peuvent tirer à travers d'autres joueurs, mais pas à travers les ennemis.
+- **Arme à distance :** Ne peut pas attaquer les ennemis adjacents (sauf exceptions explicitement prévues).
+- **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case.
 - **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
 - **Vente d'objets :** Valeur de revente de base = Coût de l'objet // 2.
