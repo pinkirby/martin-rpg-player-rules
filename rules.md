@@ -188,7 +188,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
 | **Short Sighted** | Les armes à distance à 2 mains peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance, il peut attaquer immédiatement autre une cible à portée avec la même arme. |
 | **Silent** | Lorsque le joueur n'a pas l'aggro, la première attaque silencieuse du tour inflige le double de dégâts. |
-| **Skillful** | Lorsque 2 type d'armes différents (corps à corps, à distance, explosifs, main vide) sont équipés, peut au coût d'une action et une relance, attaquer avec une arme à 1 main de l'inventaire ou lancer un objet/explosif de l'inventaire. |
+| **Skillful** | Lorsque 2 type d'armes différents (corps à corps, à distance, explosifs, main vide) sont équipés, peut au coût d'une action et une relance, attaquer avec une arme à 1 main de l'inventaire ou lancer un objet/explosif de l'inventaire. (1 fois par tour) |
 | **Sleight of Hands** | Peut déséquiper et équiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge immédiatement au coût d'une action. |
 | **Strategist** | S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas déjà de point d'action supplémentaire ce tour-ci, il gagne 2 points d'action supplémentaires au prochain tour. |
 
