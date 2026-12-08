@@ -1,6 +1,6 @@
 # Création de personnage
 
-> **Notation mathématique :** L'opérateur `//` désigne la **division entière** (arrondie vers l'infini négatif, comme en programmation / floor(a / b)). Par exemple, 7 // 2 = 3.
+> **Notation mathématique :** L'opérateur `//` désigne la **division entière** (arrondie vers l'entier inférieur, comme en programmation / floor(a / b)). Par exemple, 7 // 2 = 3.
 
 Chaque joueur doit faire les **3 choix** suivants pour créer son personnage :
 
@@ -175,7 +175,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Fast Fingers** | Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite immédiatement. |
 | **Informant** | Lorsqu'un allié devient adjacent au joueur durant le tour de ce dernier, l'allié gagne `1 + (CHR // 6)` points de mouvement supplémentaires au prochain tour et inflige `1 + (CHR // 3)` dégâts supplémentaires sur sa prochaine attaque. **Maximum 1 buff de l'Informant par joueur.** |
 | **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. Avoir toutes les mains vides donne `1 + (END // 4)` points mouvements supplémentaires pour le tour (doit avoir les mains vide durant le déplacement) |
-| **Loot Goblin** | Permet d'effectuer un pillage `1 + (LCK // 4)` fois supplémentaire lors d'un pillage. Obtient le double du butin à la fin du combat |
+| **Loot Goblin** | Permet d'effectuer `1 + (LCK // 4)` pillages supplémentaires lors d'un repos. Obtient le double du butin à la fin du combat |
 | **Lucky Bastard** | Augmente de `1 + (LCK // 6)` le nombre de faces du dé provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). |
 | **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. |
 | **Opportunist** | Lorsqu'un ennemi se désengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
