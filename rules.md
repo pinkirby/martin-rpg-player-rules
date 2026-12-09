@@ -121,8 +121,10 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 ### Leader
 - **Passif :** Peut toujours dépenser une action pour donner une action à un allié adjacent.
 - **Action spéciale :**
-  - Donne une action standard à 2 alliés dans un rayon de `1 + (CHR // 2)` cases.
+  - Cible `(CHR // 3)` alliés dans un rayon de `1 + (CHR // 2)` cases.
   - Désengage les armes équipées des alliés ciblés.
+  - Redonne le maximum de points de mouvement du joueur.
+  - Chaque joueur ciblé effectue son action (dans l'ordre établi par le Leader)
 
 ### Medic
 - **Passif :** Utiliser un medkit sur un allié adjacent ne coûte pas d'action.
@@ -358,12 +360,16 @@ Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a
 
 #### 11. Lancer un objet
 - Lance un objet équipé à une portée de 4 cases. Si c'est un consommable lancé sur un allié, celui-ci gagne directement ses effets.
+- Un objet lancé qui n'a pas explosé ni été consommé est au sol.
 
-#### 12. Perdre l'aggro
+#### 12. Ramasser un objet
+- Rammasser un objet au sol sur la case du joueur.
+
+#### 13. Perdre l'aggro
 **Condition :** Ne pas être engagé
 - Fait perdre le statut d'aggro au joueur.
 
-#### 13. Action contextuelle
+#### 14. Action contextuelle
 - Action créative à la discrétion du DM.
 
 ### Phase de fin de tour
