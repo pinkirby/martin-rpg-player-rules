@@ -83,6 +83,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Action spéciale :** Attaque 2 fois avec une arme au corps à corps équipée sans engager l'arme utilisée ainsi.
 
 ### Bully
+- **Passif :** Un ennemi marqué par le Bully ne perd sa marque qu'à la fin du tour de cet ennemi.
 - **Action spéciale :**
   - Rend `1 + (CHR // 6)` cibles immobiles dans un rayon de `1 + (CHR // 2)` cases jusqu'au prochain tour du Bully.
   - **Marque** la cible.
