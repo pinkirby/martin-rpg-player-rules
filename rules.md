@@ -18,7 +18,7 @@ Chaque joueur doit faire les **3 choix** suivants pour créer son personnage :
 | **Points d'action** | Nombre d'actions maximal qu'un joueur peut effectuer dans un même tour. |
 | **Relances** | Nombre total de relances de dés avec lequel le joueur commence un combat. Utilisable à chaque jet de dé pour rejouer et changer sa valeur immédiatement (réduit le total de 1 ; impossible à 0). |
 | **Points de mouvement** | Nombre total de déplacements qu'un joueur peut faire lors d'un tour. Un déplacement correspond à se déplacer sur une case adjacente sur la grille de jeu. |
-| **Précision** | Dicte la difficulté à toucher une cible au combat. À 0, il est impossible de toucher une cible. Chaque point de précision correspond au nombre de faces du dé (d20) menant à un succès en partant du 20 vers le bas (ex. : 5 de précision = 5 faces : 20, 19, 18, 17, 16 en succès et moins de 16 en échec ; 7 de base = 7 faces : 14 à 20). |
+| **Précision** | Dicte la difficulté à toucher une cible au combat. À 0, il est impossible de toucher une cible. Chaque point en précision augmente de 5% la chance de toucher la cible. |
 
 ### Statistiques de base
 
