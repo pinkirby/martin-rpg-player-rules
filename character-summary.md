@@ -22,7 +22,7 @@
 | Cowboy | Spécialiste des pistolets, tir plusieurs fois d'affilées | AGI, PER |
 | Hitman | Dual Wield, kill bonus | AGI, PER |
 | Leader | Donne plusieurs actions au alliés | CHR |
-| Medic | Healer à distance, peut donnes un shield | INT |
+| Medic | Healer à distance, peut donner un shield | INT |
 | Professional Pitcher | Lance des objets pour attaquer ou pour buffer des alliés | STR, INT |
 | Rogue | "Dash-attack" puissante, melee, furtif-ish | STR, PER |
 | Rummager | Loot continuellement, fabrique des explosifs | LCK, INT |
