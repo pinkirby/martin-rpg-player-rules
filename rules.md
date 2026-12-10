@@ -53,7 +53,7 @@ Les valeurs d'une caractéristique sont comprises entre **0 et 10**. Chaque poin
 | **Force** | **STR** | +1 dégât par attaque au corps à corps par tranche de 3 points attribués (`STR // 3`). |
 | **Perception** | **PER** | Augmente la précision du joueur de `PER // 2`. |
 | **Endurance** | **END** | +1 maximum de points de vie par point attribué ; augmente les points de mouvement de `END // 3`. |
-| **Charisme** | **CHR** | Réduit le coût d'achat des objets de 5% par point investi ; chaque marchand rencontré un bond de `(CHR // 4) * 10`$ à dépenser sur sa marchandise ; augmente la valeur de revente de chaque objet possédé: (`Prix de revente * (1 + CHR*(0.05))`). |
+| **Charisme** | **CHR** | Réduit le coût d'achat des objets de 5% par point investi ; chaque marchand rencontré offre un bond de `(CHR // 4) * 10`$ à dépenser sur sa marchandise ; augmente la valeur de revente de chaque objet possédé: (`Prix de revente * (1 + CHR*(0.05))`). |
 | **Intelligence** | **INT** | +1 dégât infligé par les explosifs par tranche de 3 points attribués (`INT // 3`). |
 | **Agilité** | **AGI** | +1 dégât infligé par les armes à distance par tranche de 3 points attribués (`AGI // 3`). |
 | **Chance** | **LCK** | Augmente le nombre maximal de relances du joueur de `LCK // 2`. |
