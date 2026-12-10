@@ -127,7 +127,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Chaque joueur ciblé effectue son action (dans l'ordre établi par le Leader)
 
 ### Medic
-- **Passif :** Utiliser un medkit sur un allié adjacent ne coûte pas d'action.
+- **Passif :** Utiliser un medkit sur un allié adjacent ne coûte pas d'action. Peut restaurer au-delà du maximum de points de vie. Le surplus est divisé en deux (rounded down), forme des points de vie temporaires supplémentaire et se retire à la fin du tour du joueur restauré. Il obtient le double de medkit lorsqu'il en aquiert.
 - **Action spéciale (au choix) :**
   - Stabilise un allié et lui donne `1 + (INT // 2)` points de vie.
   - Converti un medkit en pistolet régénérateur et tire sur une cible alliée (jet de précision requis pour toucher). Si touchée, la cible regagne les points de vie d'un medkit standard + `1 + (INT // 2)` points de vie.
@@ -139,12 +139,11 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Lance un objet équipé.
 
 ### Rogue
-- **Passif :** N'est engagé uniquement à la fin du tour s'il reste adjacent à un ennemi attaqué.
+- **Passif :** Immédiatemment après son action spécial, il n'engage pas l'ennemi attaqué s'il se déplace pour sa prochaine action.
 - **Condition :** Ne pas être engagé ou payer 1 action supplémentaire.
 - **Action spéciale :**
   - Se déplace jusqu'à 2 cases vers un ennemi immédiatement (le déplacement doit se terminer adjacent à un ennemi).
-  - Attaque un ennemi avec une arme de corps à corps et double les dégats infligés de l'attaque.
-  - Dégage l'arme utilisé si le joueur n'avait pas l'aggro avant d'attaquer.
+  - Attaque un ennemi avec une arme de corps à corps à 1 main, le dégat de base de l'attaque est la somme des deux armes (c.-à-c) équipées. Les dégats infligés sont doublés.
 
 ### Rummager
 - **Passif :** Hors combat, peut faire l'action de fouiller jusqu'à `1 + (LCK // 2)` fois entre chaque repos court au lieu d'une seule.
@@ -160,10 +159,10 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Attaque avec une arme à un coup (*Single shot*) avec un bonus de précision temporaire de `1 + (PER // 4)` pour l'attaque et double les dégats infligés de l'attaque.
 
 ### Soldier
-- **Passif :** Hors combat, durant un repos (court ou long), permet de greffer une arme de corps à corps (1 main) de l'inventaire ou un lance-grenade sur une arme à distance à 2 mains. Cette arme est ainsi **modifiée** (autant d'armes modifiées dans l'inventaire que souhaité ; une greffe peut remplacer l'existante). Un lance-grenade n'accepte qu'un seul type d'explosif (choisi à la fabrication).
+- **Passif :** Hors combat, durant un repos, permet de greffer une arme de corps à corps (1 main) de l'inventaire ou un lance-grenade sur une arme à distance à 2 mains. Cette arme est ainsi **modifiée** (autant d'armes modifiées dans l'inventaire que souhaité ; une greffe peut remplacer l'existante). Un lance-grenade n'accepte qu'un seul type d'explosif (choisi à la fabrication). La greffe peut toujours être utilisé, par n'importe qui, pour une action. Une action de recharge peut recharger un lance-grenade.
 - **Condition :** Avoir une arme modifiée équipée.
-- **Action spéciale :** Attaque avec l'arme modifiée, puis enchaîne au choix avec l'une de ces options :
-  - Attaque avec l'arme greffée et engage l'arme greffée
+- **Action spéciale (ne coûte pas d'action) :**
+  - Attaque avec l'arme greffée et engage la greffe
   - Lance l'explosif chargé.
   - Charge le lance-grenade avec un explosif de l'inventaire.
 
@@ -171,7 +170,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Passif :** Les cible atteintes par une attaque silencieuse sont **marqué**.
 - **Action spéciale :**
   - Provoque la perte de l'engagement des ennemis adjacents.
-  - Donne une action de mouvement gratuite immédiatement (`3 + (END // 3)` cases).
+  - Donne une action de mouvement gratuite immédiatement (`3 + (END // 3)` cases max).
   - Provoque la perte de l'aggro pour le tour.
   - Rend la prochaine attaque silencieuse (ne provoque pas l'aggro des ennemis).
 
@@ -194,7 +193,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Party Animal** | Peut consommer ou donner une boisson ou drogue gratuitement (sans utiliser d'action) **Maximum 1 fois par tour**. Les bonus des boissons et drogues consommées, offertes ou lancé à un allié sont doublés. Reçoit le double lorsqu'une boisson ou drogue est obtenue. |
 | **Quick Pocket** | Obtient une main supplémentaire utilisable exclusivement pour lancer des objets ou équiper un explosif (pas d'arme). Permet d'effectuer gratuitement jusqu'à **1 action par tour** parmi : utiliser un consommable sur soi-même, utiliser un consommable sur un allié adjacent, ou donner un objet à un allié adjacent. |
 | **Resilient** | Lorsque le joueur se fait infliger des dégats, il peut immédiatemment perdre l'aggro et ne plus être engagé par les ennemis adjacents |
-| **Retaliator** | La première fois qu'un joueur se fait attaquer par un ennemi engagé, il peut effectuer une contre-attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
+| **Retaliator** | La première fois après son tour, lorsqu'il se fait attaquer par un ennemi engagé, il peut effectuer une contre-attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
 | **Rocket Scientist** | Augmente le rayon d'impact des explosifs de `LCK // 3 - LCK // 9`. Le joueur et ses alliés sont immunisés aux explosifs durant le tour du joueur. Reçoit le double d'explosifs lorsqu'il en obtient. |
 | **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
 | **Short Sighted** | Les armes à distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance à 2 mains, il peut attaquer immédiatement autre une cible à portée avec la même arme. **Maximum 1 fois par tour** |
@@ -211,14 +210,14 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 
 - **Adjacence :** Deux entités ou cases sont considérées comme **adjacentes** si elles se touchent orthogonalement (haut, bas, gauche, droite)
 - **Engager une arme :** Consiste à *tap* (tourner/incliner) la carte correspondant à la main qui tient l'arme.
-- **Engagement d'ennemi :** Être adjacent à l'ennemi et s'être fait attaquer par cet ennemi au moins une fois ou immédiatemment après avoir attaquer un ennemi adjacent.
+- **Engagement d'ennemi :** Être adjacent à un ennemi et attaquer, s'être fait attaquer ou terminer son mouvement adjacent à cet ennemi.
 - **Équipement en main :** Une seule arme équipée par main.
 - **Attaque de mêlée :** Toujours silencieuse.
 - **Arme à distance :** Ne peut pas attaquer les ennemis adjacents (sauf exceptions explicitement prévues).
 - **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case.
 - **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
-- **Marqué :** un ennemi marqué se fait infligé 5 de dégats supplémentaires la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire sa marque ensuite.
+- **Marqué :** un ennemi marqué se fait infligé 5 de dégats supplémentaires la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire sa marque ensuite. Un dégat de marque ne peut pas être modifié ou doublé.
 - **Vente d'objets :** Valeur de revente de base = Coût de l'objet // 2.
 - **Lecture des règles :** À tout moment, un joueur peut lire les règles du jeu, même au risque de « casser la vibe », sauf si son INT est strictement inférieur à 0 (ses capacités cognitives ne lui permettent pas de comprendre les règles).
 
@@ -257,9 +256,9 @@ Lancer un **d8** pour ajouter des objets à l'inventaire :
 
 | d8 | Objets obtenus |
 | :---: | :--- |
-| **1** | 2 Balles standards |
-| **2** | 4 Balles standards |
-| **3** | 6 Balles standards |
+| **1** | 3 Balles standards |
+| **2** | 6 Balles standards |
+| **3** | Boisson/drogue |
 | **4** | 2 Munitions uniques |
 | **5** | 1 Medkit |
 | **6** | 1 Bâton de dynamite |
@@ -374,7 +373,8 @@ Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a
 
 ### Phase de fin de tour
 
-- Perd les malus actifs du tour
+- Perd les malus actifs du tour.
+- Un joueur peut choisir de prendre l'aggro.
 ---
 
 ## Butin (*Loot*)
