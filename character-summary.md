@@ -1,4 +1,4 @@
-## Charactéristique (12 points)
+## Charactéristiques (12 points)
 
 | Caractéristique | Abréviation | Effets et bonus |
 | :--- | :---: | :--- |
