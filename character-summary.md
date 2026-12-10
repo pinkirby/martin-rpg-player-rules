@@ -5,7 +5,7 @@
 | **Force** | **STR** | Dégats corps à corps (melee) |
 | **Perception** | **PER** | Précision |
 | **Endurance** | **END** | Mouvement et points de vie |
-| **Charisme** | **CHR** | Rabais au marchand et reçoit des cadeaux du marchand |
+| **Charisme** | **CHR** | Rabais/Cadeaux au marchand |
 | **Intelligence** | **INT** | Dégats d'explosifs |
 | **Agilité** | **AGI** | Dégâts d'armes à distance |
 | **Chance** | **LCK** | Relances (Rerolls) |
