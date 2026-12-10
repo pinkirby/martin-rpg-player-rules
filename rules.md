@@ -133,7 +133,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Converti un medkit en pistolet régénérateur et tire sur une cible alliée (jet de précision requis pour toucher). Si touchée, la cible regagne les points de vie d'un medkit standard + `1 + (INT // 2)` points de vie.
 
 ### Professional Pitcher
-- **Passif :** Lance les objets avec une portée accrue de `2 + (STR // 3)` cases. Peut toujours lancer n'importe quel type d'objet (sauf des munitions) pour infliger `2 + (STR // 3)` dégats à une cible. 
+- **Passif :** Lance les objets avec une portée accrue de `1 + (STR // 4)` cases. Peut toujours lancer n'importe quel type d'objet (sauf des munitions) pour infliger `2 + (STR // 3)` dégats à une cible. 
 - **Action spéciale :**
   - Équipe jusqu'à un objet dans 2 mains libres.
   - Lance un objet équipé.
@@ -306,7 +306,7 @@ Lancer un **d8** pour ajouter des objets à l'inventaire :
 | **Mêlée** | 1 case |
 | **Rifle** | 9 cases |
 | **Crossbow** | 6 cases |
-| **Lancer** | 4 cases |
+| **Lancer** | 3 cases |
 
 ##### Coup critique et dégâts
 - **Coup critique :** Double les dégâts infligés de l'attaque en cours.
