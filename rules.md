@@ -127,7 +127,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Chaque joueur ciblé effectue son action (dans l'ordre établi par le Leader)
 
 ### Medic
-- **Passif :** Utiliser un medkit sur un allié adjacent ne coûte pas d'action. Peut restaurer au-delà du maximum de points de vie. Le surplus est divisé en deux (rounded down), forme des points de vie temporaires supplémentaire et se retire à la fin du tour du joueur restauré. Il obtient le double de medkit lorsqu'il en aquiert.
+- **Passif :** Obtient le double de medkit lorsqu'il en aquiert. Utiliser un medkit sur un allié adjacent ne coûte pas d'action. Peut restaurer au-delà du maximum de points de vie. Le surplus est divisé en deux (rounded down) et forme des points de vie temporaires supplémentaires et se retire à la fin du tour du joueur restauré.
 - **Action spéciale (au choix) :**
   - Stabilise un allié et lui donne `1 + (INT // 2)` points de vie.
   - Converti un medkit en pistolet régénérateur et tire sur une cible alliée (jet de précision requis pour toucher). Si touchée, la cible regagne les points de vie d'un medkit standard + `1 + (INT // 2)` points de vie.
