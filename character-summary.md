@@ -48,7 +48,7 @@
 | Quick pocket | Plus facile de lancer des objets | Professional Pitcher, Rummager, Medic |
 | Resilient | Devient furtif une fois attaqué | Rogue, Sniper, Hitman |
 | Retaliator | Permet de contre-attaquer en melee | Bouncer, Brawler |
-| Rocket Scientist | Grosse explosion, safe pour alliés | Professional Pitcher, Rummager, Medic, Card Dealer |
+| Rocket Scientist | géantes explosions, safe pour les alliés | Professional Pitcher, Rummager, Medic, Card Dealer |
 | Rescuer | Lors de crises, gagne du mouvement, precision, les medkits sont meilleurs | Medic, Rummager |
 | Short Sighted | Peut tirer en melee avec les armes ranges avec bonus | Soldier, Sniper, Hitman |
 | Silent | Permet de réutiliser les armes silencieuses | Spy, Rogue |

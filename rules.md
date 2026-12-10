@@ -181,7 +181,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | Talent | Effet |
 | :--- | :--- |
 | **Clumsy** | Lorsqu'un jet de dé fait rater la cible et que le résultat du dé est pair, obtient `1 + (LCK // 4)` relances (jusqu'au maximum de relances). |
-| **Eagle Eye** | Les attaques à `6 - (PER // 3)` cases de distance ou plus ont `2 + (PER // 3)` de précision supplémentaire, rendent l'ennemi atteint **déstabilisé** et **marqué**. |
+| **Eagle Eye** | Les attaques à `6 - (PER // 3)` cases de distance ou plus ont `2 + (PER // 3)` de précision supplémentaire, rendent l'ennemi atteint **déstabilisé** et **marqué** (avant les dégats). |
 | **Informant** | Lorsqu'un allié devient adjacent au joueur durant le tour de ce dernier, l'allié gagne `1 + (CHR // 6)` points de mouvement supplémentaires au prochain tour et inflige `3 + (CHR // 3)` dégâts supplémentaires et `1 + (CHR // 3)` sur sa prochaine attaque. **Maximum 1 buff de l'Informant par joueur.** |
 | **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. Avoir toutes les mains vides donne `(END // 3)` points mouvements supplémentaires pour le tour (doit avoir les mains vide durant le déplacement) |
 | **Loot Goblin** | Permet d'effectuer `1 + (LCK // 4)` pillages supplémentaires lors d'un repos. Obtient le double du butin à la fin du combat |
@@ -217,7 +217,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case.
 - **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
-- **Marqué :** un ennemi marqué se fait infligé 5 de dégats supplémentaires la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire sa marque ensuite. Un dégat de marque ne peut pas être modifié ou doublé.
+- **Marqué :** un ennemi marqué se fait infligé 5 de dégats supplémentaires la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire sa marque ensuite. Un dégat de marque ne peut pas être modifié ou doublé. Un ennemi ne peut être marqué qu'une seule fois par tour.
 - **Vente d'objets :** Valeur de revente de base = Coût de l'objet // 2.
 - **Lecture des règles :** À tout moment, un joueur peut lire les règles du jeu, même au risque de « casser la vibe », sauf si son INT est strictement inférieur à 0 (ses capacités cognitives ne lui permettent pas de comprendre les règles).
 
