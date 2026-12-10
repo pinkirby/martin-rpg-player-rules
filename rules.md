@@ -314,7 +314,7 @@ Lancer un **d8** pour ajouter des objets à l'inventaire :
 | Type d'attaque | Formule de dégâts | Notes |
 | :--- | :--- | :--- |
 | **Corps à corps** | Dégâts de l'arme + `(STR // 3)` | Toujours silencieuse. |
-| **Coup de poing** | Dégâts de l'arme + `(STR // 3)` | Main vide. |
+| **Coup de poing** | 1 + `(STR // 3)` | Main vide. |
 | **À distance** | Dégâts de l'arme + `(AGI // 3)` | Ne peut pas atteindre une cible adjacente. |
 | **Explosifs** | Dégâts de l'explosif + `(INT // 3)` | Rayon d'explosion par défaut : 1 cases (+ la case de l'explosif) |
 
