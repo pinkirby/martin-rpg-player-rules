@@ -17,7 +17,7 @@
 | Bouncer | Tank, taunt et debuff les ennemis | END, CHR |
 | Boxer | Spécialiste à main nues, frappe plusieurs fois d'affilées | STR, PER |
 | Brawler | Spécialiste au melee (2 mains), attaque souvent | STR, PER |
-| Bully | Buff alliés / Débuff ennemies (Bard-like) | CHR |
+| Bully | Buff alliés / Debuff ennemis (Bard-like) | CHR |
 | Card Dealer | Gagne des effets aléatoires | LCK |
 | Cowboy | Spécialiste des pistolets, tir plusieurs fois d'affilées | AGI, PER |
 | Hitman | Dual Wield, kill bonus | AGI, PER |
