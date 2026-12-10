@@ -187,7 +187,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Loot Goblin** | Permet d'effectuer `1 + (LCK // 4)` pillages supplémentaires lors d'un repos. Obtient le double du butin à la fin du combat |
 | **Long Arms** | Les armes corps à corps ont une portée accrue de 1 case. |
 | **Lucky Bastard** | Augmente de `1 + (LCK // 6)` le nombre de faces du dé provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). |
-| **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. **Maximum 1 fois par tour** |
+| **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. **Maximum 1 attaque dans le tour** |
 | **Opportunist** | Lorsqu'un ennemi se désengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
 | **Overconfident** | Permet de porter n'importe quelle arme dans une seule main. Si l'arme nécessite normalement 2 mains, sa précision est réduite de `3 - (PER // 3)`. |
 | **Party Animal** | Peut consommer ou donner une boisson ou drogue gratuitement (sans utiliser d'action) **Maximum 1 fois par tour**. Les bonus des boissons et drogues consommées, offertes ou lancé à un allié sont doublés. Reçoit le double lorsqu'une boisson ou drogue est obtenue. |
