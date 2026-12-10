@@ -83,10 +83,9 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Action spéciale :** Attaque 2 fois avec une arme au corps à corps équipée sans engager l'arme utilisée ainsi.
 
 ### Bully
-- **Passif :** Un ennemi marqué par le Bully ne perd sa marque qu'à la fin du tour de cet ennemi.
 - **Action spéciale :**
   - Rend `1 + (CHR // 6)` cibles immobiles dans un rayon de `1 + (CHR // 2)` cases jusqu'au prochain tour du Bully.
-  - **Marque** la cible.
+  - **Marque** les cibles `1 + (PER // 4)` fois.
   - Les alliés dans un rayon de `1 + (CHR // 3)` cases augmentent leur précision de `1 + (CHR // 4)` contre les cibles ennemies atteintes par cette action spéciale.
   - *Rappel :* Une cible ennemie ne peut être immobilisée qu'une seule fois par combat. Les immobilisations subséquentes sur une même cible la rendent **déstabilisée** à la place.
 
@@ -168,7 +167,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Charge le lance-grenade avec un explosif de l'inventaire.
 
 ### Spy
-- **Passif :** Les cible atteintes par une attaque silencieuse sont **marqué**.
+- **Passif :** Les cible atteintes par une attaque silencieuse sont **marqué** `1 + (PER // 6)` fois.
 - **Action spéciale :**
   - Provoque la perte de l'engagement des ennemis adjacents.
   - Donne une action de mouvement gratuite immédiatement (`3 + (END // 3)` cases max).
@@ -198,7 +197,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Rocket Scientist** | Augmente le rayon d'impact des explosifs de `LCK // 3 - LCK // 9`. Le joueur et ses alliés sont immunisés aux explosifs durant le tour du joueur. Reçoit le double d'explosifs lorsqu'il en obtient. |
 | **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
 | **Short Sighted** | Les armes à distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance à 2 mains, il peut attaquer immédiatement autre une cible à portée avec la même arme. **Maximum 1 fois par tour** |
-| **Silent** | Lorsque le joueur n'a pas l'aggro, les attaques silencieuses n'engagent pas les armes utilisées. |
+| **Silent** | Lorsque le joueur n'a pas l'aggro, les attaques silencieuses n'engagent pas les armes utilisées. **Maximum 1 fois par tour** |
 | **Sleight of Hands** | Peut déséquiper et équiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge immédiatement au coût d'une action. Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite immédiatement.|
 | **Strategist** | S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas déjà de point d'action supplémentaire de ce talent ce tour-ci, il gagne 2 points d'action supplémentaires au prochain tour. |
 | **Versatile** | Lorsque 2 type d'armes différents (corps à corps, à distance, explosifs, main vide) sont équipés, peut au coût d'une action et une relance, attaquer avec une arme à 1 main de l'inventaire ou lancer un objet/explosif de l'inventaire. **Maximum 1 fois par tour** |
@@ -218,7 +217,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case.
 - **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
-- **Marqué :** un ennemi marqué se fait infligé 5 de dégats supplémentaires la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire sa marque ensuite. Un dégat de marque ne peut pas être modifié ou doublé. Un ennemi ne peut être marqué qu'une seule fois par tour.
+- **Marqué :** un ennemi marqué se fait infligé 5 de dégats supplémentaires (par marque) la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire ses marques ensuite. Un dégat de marque ne peut pas être modifié ou doublé. Un ennemi peut avoir plusieurs marque à la fois.
 - **Vente d'objets :** Valeur de revente de base = Coût de l'objet // 2.
 - **Lecture des règles :** À tout moment, un joueur peut lire les règles du jeu, même au risque de « casser la vibe », sauf si son INT est strictement inférieur à 0 (ses capacités cognitives ne lui permettent pas de comprendre les règles).
 

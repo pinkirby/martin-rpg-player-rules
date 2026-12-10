@@ -16,8 +16,8 @@
 | :--- | :---: | :--- |
 | Bouncer | Tank, taunt et debuff les ennemis | END, CHR |
 | Boxer | Spécialiste à main nues, frappe plusieurs fois d'affilées | STR, PER |
-| Brawler | Spécialiste au melee (2 mains), attaque souvent | STR, PER |
-| Bully | Buff alliés / Debuff ennemis (Bard-like) | CHR |
+| Brawler | Spécialiste au melee (2 mains), attaque souvent | STR, END |
+| Bully | Buff alliés / Debuff ennemis (Bard-like) | CHR, PER |
 | Card Dealer | Gagne des effets aléatoires | LCK |
 | Cowboy | Spécialiste des pistolets, tir plusieurs fois d'affilées | AGI, PER |
 | Hitman | Dual Wield, kill bonus | AGI, PER |
@@ -28,7 +28,7 @@
 | Rummager | Loot continuellement, fabrique des explosifs | LCK, INT |
 | Sniper | Spécialiste des snipers, attaques puissantes et précises | PER, AGI |
 | Soldier | Mod ses fusils, très polyvalent | AGI, STR, INT |
-| Spy | Extrêmement furtif, gros mouvements, debuff les ennemis | END |
+| Spy | Extrêmement furtif, gros mouvements, debuff les ennemis | END, PER |
 
 ## Talent (1 choix)
 
