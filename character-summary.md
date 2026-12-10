@@ -41,7 +41,7 @@
 | Loot Goblin | Meilleur loot, meilleurs fouilles | Rummager, Card Dealer |
 | Long Arms | Plus de range au melee | Brawler, Boxer, Bouncer |
 | Lucky Bastard | Crit plus facilement | Card Dealer, Rummager, Sniper, Rogue |
-| Maniac | Permet de cleave, i.e. attaquer plusieurs cible en melee | Brawler, Boxer, Rogue |
+| Maniac | Permet de cleave, i.e. attaquer plusieurs cibles en melee | Brawler, Boxer, Rogue |
 | Opportunist | Permet de faire des attaques d'opportunité | Bouner, Brawler |
 | Overconfident | Permet de porter n'importe quel arme dans une seule main | Hitman, Soldier, Brawler, Rogue |
 | Party Animal | Effet des boissons/drogues sont doublés, en loot plus | Professional Pitcher, Rummager, Spy | 
