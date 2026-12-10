@@ -23,7 +23,7 @@
 | Hitman | Dual Wield, kill bonus | AGI, PER |
 | Leader | Donne plusieurs actions au alliés | CHR |
 | Medic | Healer à distance, donne une shield | INT |
-| Professional Pitcher | Lance des objets pour attaquer, buffer alliés | STR, INT |
+| Professional Pitcher | Lance des objets pour attaquer ou pour buffer des alliés | STR, INT |
 | Rogue | "Dash-attack" puissante, melee, furtif-ish | STR, PER |
 | Rummager | Loot continuellement, fabrique des explosifs | LCK, INT |
 | Sniper | Spécialiste des snipers, attaques puissantes et précises | PER, AGI |
