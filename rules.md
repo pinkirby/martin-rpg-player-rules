@@ -37,8 +37,8 @@ Valeur maximale de base pour chacune des statistiques du joueur :
 ## Possessions de départ
 
 - **20 $**
-- **1 arme à distance** (au choix : Colt 45, Revolver)
-- **1 arme de mêlée** (au choix : Bâton, Couteau)
+- **1 arme à distance** (au choix)
+- **1 arme de mêlée** (au choix)
 - **3 chargeurs remplis** (6 balles chacun)
 - **1 Medkit**
 
