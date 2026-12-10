@@ -53,7 +53,7 @@ Les valeurs d'une caractéristique sont comprises entre **0 et 10**. Chaque poin
 | **Force** | **STR** | +1 dégât par attaque au corps à corps par tranche de 3 points attribués (`STR // 3`). |
 | **Perception** | **PER** | Augmente la précision du joueur de `PER // 2`. |
 | **Endurance** | **END** | +1 maximum de points de vie par point attribué ; augmente les points de mouvement de `END // 3`. |
-| **Charisme** | **CHR** | Réduit le coût d'achat des objets ; chaque marchand rencontré offre `1 + (CHR // 2)` balles ou `(CHR // 4)` $ gratuitement ; augmente la valeur de revente de chaque objet possédé. |
+| **Charisme** | **CHR** | Réduit le coût d'achat des objets de 5% par point investi ; chaque marchand rencontré un bond de `(CHR // 4) * 10`$ à dépenser sur sa marchandise ; augmente la valeur de revente de chaque objet possédé: (`Prix de revente * (1 + CHR*(0.05))`). |
 | **Intelligence** | **INT** | +1 dégât infligé par les explosifs par tranche de 3 points attribués (`INT // 3`). |
 | **Agilité** | **AGI** | +1 dégât infligé par les armes à distance par tranche de 3 points attribués (`AGI // 3`). |
 | **Chance** | **LCK** | Augmente le nombre maximal de relances du joueur de `LCK // 2`. |
@@ -72,7 +72,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Force les ennemis dans un rayon de `1 + (CHR // 4)`  d'engager le Bouncer si possible.
 
 ### Boxer
-- **Passif :** les poings inflige `1 + (STR // 6)` dégats.
+- **Passif :** Les poings inflige `2 + (STR // 3)` dégats.
 - **Condition :** Avoir les deux mains vides.
 - **Action spéciale :** Attaque une même cible avec une précision réduite de 2 jusqu'à ce qu'une des conditions suivantes soit vérifiée :
   - `2 + (STR // 2)` attaques ont été faites.
@@ -181,7 +181,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | Talent | Effet |
 | :--- | :--- |
 | **Clumsy** | Lorsqu'un jet de dé fait rater la cible et que le résultat du dé est pair, obtient `1 + (LCK // 4)` relances (jusqu'au maximum de relances). |
-| **Eagle Eye** | Les attaques à `6 - (PER // 3)` cases de distance ou plus ont `2 + (PER // 3)` de précision supplémentaire, rendent l'ennemi atteint **déstabilisé** et **marqué** (avant les dégats). |
+| **Eagle Eye** | Les attaques à `6 - (PER // 3)` cases de distance ou plus ont `2 + (PER // 3)` de précision supplémentaire, rendent l'ennemi atteint **déstabilisé** et **marqué**. |
 | **Informant** | Lorsqu'un allié devient adjacent au joueur durant le tour de ce dernier, l'allié gagne `1 + (CHR // 6)` points de mouvement supplémentaires au prochain tour et inflige `3 + (CHR // 3)` dégâts supplémentaires et `1 + (CHR // 3)` sur sa prochaine attaque. **Maximum 1 buff de l'Informant par joueur.** |
 | **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. Avoir toutes les mains vides donne `(END // 3)` points mouvements supplémentaires pour le tour (doit avoir les mains vide durant le déplacement) |
 | **Loot Goblin** | Permet d'effectuer `1 + (LCK // 4)` pillages supplémentaires lors d'un repos. Obtient le double du butin à la fin du combat |
