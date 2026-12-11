@@ -167,8 +167,8 @@ Un arch\'etype offre l'option d'une action sp\'eciale exclusive utilisable \text
 
 \subsubsection{Cowboy}
 \begin{itemize}
-    \item \textbf{Passif :} Lorsque le Cowboy \'equipe un pistolet, il peut attaquer avec imm\'ediatement.
-    \item \textbf{Condition :} Avoir une main vide et une main \'equip\'ee d'une arme avec un barillet.
+    \item \textbf{Passif :} Lorsque le Cowboy \'equipe un pistolet, il peut attaquer avec imm\'ediatement (1 fois par tour).
+    \item \textbf{Condition :} Avoir une main vide et une main \'equip\'ee d'un pistolet.
     \item \textbf{Action sp\'eciale :} Attaque une m\^eme cible avec une pr\'ecision r\'eduite de 2 jusqu'\`a ce qu'une des conditions suivantes soit v\'erifi\'ee :
     \begin{itemize}
         \item \texttt{2 + (AGI // 2)} attaques ont \'et\'e faites.
@@ -189,7 +189,7 @@ Un arch\'etype offre l'option d'une action sp\'eciale exclusive utilisable \text
 
 \subsubsection{Leader}
 \begin{itemize}
-    \item \textbf{Passif :} Peut toujours d\'epenser une action pour donner une action \`a un alli\'e adjacent.
+    \item \textbf{Passif :} Peut toujours d\'epenser une action pour donner une action \`a un alli\'e adjacent (pour son prochain tour).
     \item \textbf{Action sp\'eciale :}
     \begin{itemize}
         \item Cible \texttt{(CHR // 3)} alli\'es dans un rayon de \texttt{1 + (CHR // 2)} cases.
@@ -295,16 +295,16 @@ Un arch\'etype offre l'option d'une action sp\'eciale exclusive utilisable \text
 \textbf{Loot Goblin} & Permet d'effectuer \texttt{1 + (LCK // 4)} pillages suppl\'ementaires lors d'un repos. Obtient le double du butin \`a la fin du combat \\
 \textbf{Long Arms} & Les armes corps \`a corps ont une port\'ee accrue de 1 case. \\
 \textbf{Lucky Bastard} & Augmente de \texttt{1 + (LCK // 6)} le nombre de faces du d\'e provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). \\
-\textbf{Maniac} & En attaquant avec une arme au corps \`a corps \`a 2 mains, peut attaquer jusqu'\`a \texttt{1 + (STR // 4)} cibles suppl\'ementaires \`a port\'ee. \textbf{Maximum 1 attaque dans le tour} \\
+\textbf{Maniac} & En attaquant avec une arme au corps \`a corps, peut attaquer jusqu'\`a \texttt{1 + (STR // 4)} cibles suppl\'ementaires \`a port\'ee. \textbf{Maximum 1 attaque dans le tour} \\
 \textbf{Opportunist} & Lorsqu'un ennemi se d\'esengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps \`a corps disponible (m\^eme si engag\'ee) ou avec son poing s'il est disponible. \\
 \textbf{Overconfident} & Permet de porter n'importe quelle arme dans une seule main. Si l'arme n\'ecessite normalement 2 mains, sa pr\'ecision est r\'eduite de \texttt{3 - (PER // 3)}. \\
 \textbf{Party Animal} & Peut consommer ou donner une boisson ou drogue gratuitement (sans utiliser d'action) \textbf{Maximum 1 fois par tour}. Les bonus des boissons et drogues consomm\'ees, offertes ou lanc\'e \`a un alli\'e sont doubl\'es. Re\c{c}oit le double lorsqu'une boisson ou drogue est obtenue. \\
 \textbf{Quick Pocket} & Obtient une main suppl\'ementaire utilisable exclusivement pour lancer des objets ou \'equiper un explosif (pas d'arme). Permet d'effectuer gratuitement jusqu'\`a \textbf{1 action par tour} parmi : utiliser un consommable sur soi-m\^eme, utiliser un consommable sur un alli\'e adjacent, ou donner un objet \`a un alli\'e adjacent. \\
-\textbf{Resilient} & Lorsque le joueur se fait infliger des d\'egats, il peut imm\'ediatemment perdre l'aggro et ne plus \^etre engag\'e par les ennemis adjacents \\
+\textbf{Resilient} & Lorsque le joueur se fait infliger des d\'egats, il peut imm\'ediatement perdre l'aggro et ne plus \^etre engag\'e par les ennemis adjacents \\
 \textbf{Retaliator} & La premi\`ere fois apr\`es son tour, lorsqu'il se fait attaquer par un ennemi engag\'e, il peut effectuer une contre-attaque avec une arme au corps \`a corps disponible (m\^eme si engag\'ee) ou avec son poing s'il est disponible. \\
 \textbf{Rocket Scientist} & Augmente le rayon d'impact des explosifs de \texttt{LCK // 3 - LCK // 9}. Le joueur et ses alli\'es sont immunis\'es aux explosifs durant le tour du joueur. Re\c{c}oit le double d'explosifs lorsqu'il en obtient. \\
-\textbf{Rescuer} & Lorsqu'un alli\'e a moins de la moiti\'e de son maximum de points de vie, le joueur gagne \texttt{2 + (END // 3)} points de mouvement suppl\'ementaires et \texttt{2 + (PER // 3)} de pr\'ecision pour le tour. Les effets des medkits sont doubl\'es. Le prochain medkit perdu n'est pas retir\'e de l'inventaire. \\
-\textbf{Short Sighted} & Les armes \`a distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme \`a distance \`a 2 mains, il peut attaquer imm\'ediatement autre une cible \`a port\'ee avec la m\^eme arme. \textbf{Maximum 1 fois par tour} \\
+\textbf{Rescuer} & Lorsqu'un alli\'e a moins de la moiti\'e de son maximum de points de vie, le joueur gagne \texttt{2 + (END // 3)} points de mouvement suppl\'ementaires et \texttt{2 + (PER // 3)} de pr\'ecision pour le tour. Les effets du prochain medkits sont doubl\'es. Le prochain medkit perdu n'est pas retir\'e de l'inventaire. \\
+\textbf{Short Sighted} & Les armes \`a distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme \`a distance \`a, il peut d\'esengager l'arme imm\'ediatement. \textbf{Maximum 1 fois par tour} \\
 \textbf{Silent} & Lorsque le joueur n'a pas l'aggro, les attaques silencieuses n'engagent pas les armes utilis\'ees. \textbf{Maximum 1 fois par tour} \\
 \textbf{Sleight of Hands} & Peut d\'es\'equiper et \'equiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge imm\'ediatement au co\^ut d'une action. Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite imm\'ediatement. \\
 \textbf{Strategist} & S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas d\'ej\`a de point d'action suppl\'ementaire de ce talent ce tour-ci, il gagne 2 points d'action suppl\'ementaires au prochain tour. \\
@@ -513,7 +513,7 @@ Un ennemi est forc\'e d'attaquer uniquement les joueurs ayant l'aggro s'il y en 
 
 \paragraph{9. Donner un objet}
 \begin{itemize}
-    \item Donne un objet de l'inventaire ou \'equip\'e \`a un joueur adjacent (plac\'e dans l'inventaire de la cible).
+    \item Donne un objet de l'inventaire ou \'equip\'e \`a un joueur adjacent (plac\'e dans l'inventaire ou main vide de la cible).
 \end{itemize}
 
 \paragraph{10. Prendre un objet}

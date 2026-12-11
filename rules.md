@@ -112,8 +112,8 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 
 ### Cowboy
 
-- **Passif :** Lorsque le Cowboy équipe un pistolet, il peut attaquer avec immédiatement.
-- **Condition :** Avoir une main vide et une main équipée d'une arme avec un barillet.
+- **Passif :** Lorsque le Cowboy équipe un pistolet, il peut attaquer avec immédiatement (1 fois par tour).
+- **Condition :** Avoir une main vide et une main équipée d'un pistolet
 - **Action spéciale :** Attaque une même cible avec une précision réduite de 2 jusqu'à ce qu'une des conditions suivantes soit vérifiée :
   - `2 + (AGI // 2)` attaques ont été faites.
   - Une attaque subséquente est manquée (toute attaque faite après la toute première).
@@ -126,7 +126,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Attaque avec chacune des armes équipées.
 
 ### Leader
-- **Passif :** Peut toujours dépenser une action pour donner une action à un allié adjacent.
+- **Passif :** Peut toujours dépenser une action pour donner une action supplémentaire à un allié adjacent (pour son prochain tour).
 - **Action spéciale :**
   - Cible `(CHR // 3)` alliés dans un rayon de `1 + (CHR // 2)` cases.
   - Désengage les armes équipées des alliés ciblés.
@@ -194,16 +194,16 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **Loot Goblin** | Permet d'effectuer `1 + (LCK // 4)` pillages supplémentaires lors d'un repos. Obtient le double du butin à la fin du combat |
 | **Long Arms** | Les armes corps à corps ont une portée accrue de 1 case. |
 | **Lucky Bastard** | Augmente de `1 + (LCK // 6)` le nombre de faces du dé provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). |
-| **Maniac** | En attaquant avec une arme au corps à corps à 2 mains, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. **Maximum 1 attaque dans le tour** |
+| **Maniac** | En attaquant avec une arme au corps à corps, peut attaquer jusqu'à `1 + (STR // 4)` cibles supplémentaires à portée. **Maximum 1 attaque dans le tour** |
 | **Opportunist** | Lorsqu'un ennemi se désengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
 | **Overconfident** | Permet de porter n'importe quelle arme dans une seule main. Si l'arme nécessite normalement 2 mains, sa précision est réduite de `3 - (PER // 3)`. |
 | **Party Animal** | Peut consommer ou donner une boisson ou drogue gratuitement (sans utiliser d'action) **Maximum 1 fois par tour**. Les bonus des boissons et drogues consommées, offertes ou lancé à un allié sont doublés. Reçoit le double lorsqu'une boisson ou drogue est obtenue. |
 | **Quick Pocket** | Obtient une main supplémentaire utilisable exclusivement pour lancer des objets ou équiper un explosif (pas d'arme). Permet d'effectuer gratuitement jusqu'à **1 action par tour** parmi : utiliser un consommable sur soi-même, utiliser un consommable sur un allié adjacent, ou donner un objet à un allié adjacent. |
-| **Resilient** | Lorsque le joueur se fait infliger des dégats, il peut immédiatemment perdre l'aggro et ne plus être engagé par les ennemis adjacents |
+| **Resilient** | Lorsque le joueur se fait infliger des dégats, il peut immédiatement perdre l'aggro et ne plus être engagé par les ennemis adjacents |
 | **Retaliator** | La première fois après son tour, lorsqu'il se fait attaquer par un ennemi engagé, il peut effectuer une contre-attaque avec une arme au corps à corps disponible (même si engagée) ou avec son poing s'il est disponible. |
 | **Rocket Scientist** | Augmente le rayon d'impact des explosifs de `LCK // 3 - LCK // 9`. Le joueur et ses alliés sont immunisés aux explosifs durant le tour du joueur. Reçoit le double d'explosifs lorsqu'il en obtient. |
-| **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets des medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
-| **Short Sighted** | Les armes à distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance à 2 mains, il peut attaquer immédiatement autre une cible à portée avec la même arme. **Maximum 1 fois par tour** |
+| **Rescuer** | Lorsqu'un allié a moins de la moitié de son maximum de points de vie, le joueur gagne `2 + (END // 3)` points de mouvement supplémentaires et `2 + (PER // 3)` de précision pour le tour. Les effets du prochain medkits sont doublés. Le prochain medkit perdu n'est pas retiré de l'inventaire. |
+| **Short Sighted** | Les armes à distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme à distance, il peut désengager l'arme immédiatement. **Maximum 1 fois par tour** |
 | **Silent** | Lorsque le joueur n'a pas l'aggro, les attaques silencieuses n'engagent pas les armes utilisées. **Maximum 1 fois par tour** |
 | **Sleight of Hands** | Peut déséquiper et équiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge immédiatement au coût d'une action. Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite immédiatement.|
 | **Strategist** | S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas déjà de point d'action supplémentaire de ce talent ce tour-ci, il gagne 2 points d'action supplémentaires au prochain tour. |
@@ -363,7 +363,7 @@ Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a
 - Relève un allié tombé au combat et lui donne 1 point de vie.
 
 #### 9. Donner un objet
-- Donne un objet de l'inventaire ou équipé à un joueur adjacent (placé dans l'inventaire de la cible).
+- Donne un objet de l'inventaire ou équipé à un joueur adjacent (placé dans l'inventaire ou main vide de la cible).
 
 #### 10. Prendre un objet
 - Prend un objet de l'inventaire ou équipé d'un allié adjacent (avec son consentement) et le place dans l'inventaire ou une main vide (désengagé).
