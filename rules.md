@@ -155,7 +155,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 ### Rummager
 - **Passif :** Hors combat, peut faire l'action de fouiller jusqu'à `1 + (LCK // 2)` fois entre chaque repos court au lieu d'une seule.
 - **Condition :** Ne pas avoir l'aggro
-- **Action spéciale :**
+- **Action spéciale (au choix) :**
   - Fait l'action de fouiller durant le combat
   - Fabrique et équipe une grenade improvisée dans une main libre : coûte `10 - (INT // 3)` balles et inflige autant de dégâts qu'une dynamite standard.
 
