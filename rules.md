@@ -218,11 +218,11 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Adjacence :** Deux entités ou cases sont considérées comme **adjacentes** si elles se touchent orthogonalement (haut, bas, gauche, droite).
 - **À couvert :** Lorsqu'un joueur est à couvert d'un ennemi, cet ennemi perd 5 points de précision en attaquant ce joueur.
 - **Engager une arme :** Consiste à *tap* (tourner/incliner) la carte correspondant à la main qui tient l'arme.
-- **Engagement d'ennemi :** Être adjacent à un ennemi et attaquer, s'être fait attaquer ou terminer son mouvement adjacent à cet ennemi.
+- **Engagement d'ennemi :** Être adjacent à un ennemi après une action, de l'ennemi ou du joueur, rend les deux engagés. Un joueur engagé par un ennemi ne peut plus bouger tant qu'il est engagé par cet ennemi.
 - **Équipement en main :** Une seule arme équipée par main.
 - **Attaque de mêlée :** Toujours silencieuse.
 - **Arme à distance :** Ne peut pas attaquer les ennemis adjacents (sauf exceptions explicitement prévues).
-- **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case.
+- **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case. Il est possible de passer au travers un allié durant un mouvement.
 - **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
 - **Marqué :** un ennemi marqué se fait infligé 3 de dégats supplémentaires (par marque) la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire ses marques ensuite. Un dégat de marque ne peut pas être modifié ou doublé. Un ennemi peut avoir plusieurs marques à la fois.
@@ -357,7 +357,6 @@ Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a
 
 #### 7. Se désengager
 - Lance un **d20** : se désengage des ennemis adjacents si le résultat est supérieur à `10 - (END // 3)`.
-- *Engagement :* Un joueur ou ennemi qui attaque et est adjacent à une cible est **engagé** (pour un ennemi, cela requiert qu'il ait attaqué la cible au moins une fois en étant adjacent). Un joueur engagé par un ennemi ne peut plus bouger tant qu'il est engagé par cet ennemi.
 
 #### 8. Stabiliser un allié
 - Relève un allié tombé au combat et lui donne 1 point de vie.

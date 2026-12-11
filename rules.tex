@@ -319,11 +319,11 @@ Un arch\'etype offre l'option d'une action sp\'eciale exclusive utilisable \text
     \item \textbf{Adjacence :} Deux entit\'es ou cases sont consid\'er\'ees comme \textbf{adjacentes} si elles se touchent orthogonalement (haut, bas, gauche, droite).
     \item \textbf{\`A couvert :} Lorsqu'un joueur est \`a couvert d'un ennemi, cet ennemi perd 5 points de pr\'ecision en attaquant ce joueur.
     \item \textbf{Engager une arme :} Consiste \`a \emph{tap} (tourner/incliner) la carte correspondant \`a la main qui tient l'arme.
-    \item \textbf{Engagement d'ennemi :} \^Etre adjacent \`a un ennemi et attaquer, s'\^etre fait attaquer ou terminer son mouvement adjacent \`a cet ennemi.
+    \item \textbf{Engagement d'ennemi :} \^Etre adjacent \`a un ennemi apr\`es une action, de l'ennemi ou du joueur, rend les deux engag\'es. Un joueur engag\'e par un ennemi ne peut plus bouger tant qu'il est engag\'e par cet ennemi.
     \item \textbf{\'Equipement en main :} Une seule arme \'equip\'ee par main.
     \item \textbf{Attaque de m\^el\'ee :} Toujours silencieuse.
     \item \textbf{Arme \`a distance :} Ne peut pas attaquer les ennemis adjacents (sauf exceptions explicitement pr\'evues).
-    \item \textbf{D\'eplacement et espace :} Deux joueurs ne peuvent pas occuper la m\^eme case.
+    \item \textbf{D\'eplacement et espace :} Deux joueurs ne peuvent pas occuper la m\^eme case. Il est possible de passer au travers un allié durant un mouvement.
     \item \textbf{\'Etat critique :} Lorsqu'un joueur perd tous ses points de vie, il tombe en \'etat critique. Il doit lancer un d\'e 20 \`a chaque tour et obtenir un r\'esultat sup\'erieur \`a 15 pour se relever. En \'etat critique, le joueur a 3 chances de se relever avant de perdre son personnage d\'efinitivement. Un alli\'e stabilis\'e revient avec 1 point de vie.
     \item \textbf{D\'estabilis\'e :} R\'eduit de 1 tout ce qui est mentionn\'e sur la cible : \textbf{-1 d\'eg\^at inflig\'e}, \textbf{-1 point de mouvement} et \textbf{-1 en pr\'ecision}.
     \item \textbf{Marqu\'e :} un ennemi marqu\'e se fait inflig\'e 3 de d\'egats suppl\'ementaires (par marque) la prochaine fois qu'il se fait inflig\'e du d\'egat. Le cas \'ech\'eant, il retire ses marques ensuite. Un d\'egat de marque ne peut pas \^etre modifi\'e ou doubl\'e. Un ennemi peut avoir plusieurs marques \`a la fois.
@@ -503,7 +503,6 @@ Un ennemi est forc\'e d'attaquer uniquement les joueurs ayant l'aggro s'il y en 
 \paragraph{7. Se d\'esengager}
 \begin{itemize}
     \item Lance un \textbf{d20} : se d\'esengage des ennemis adjacents si le r\'esultat est sup\'erieur \`a \texttt{10 - (END // 3)}.
-    \item \emph{Engagement :} Un joueur ou ennemi qui attaque et est adjacent \`a une cible est \textbf{engag\'e} (pour un ennemi, cela requiert qu'il ait attaqu\'e la cible au moins une fois en \'etant adjacent). Un joueur engag\'e par un ennemi ne peut plus bouger tant qu'il est engag\'e par cet ennemi.
 \end{itemize}
 
 \paragraph{8. Stabiliser un alli\'e}
