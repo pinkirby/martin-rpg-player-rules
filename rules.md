@@ -286,7 +286,7 @@ Lancer un **d10** pour ajouter des objets à l'inventaire :
 
 1. Il y a deux camps : **Alliés** et **Ennemis**.
 2. Le DM et un joueur lancent chacun un dé. Le camp le plus élevé commence (en cas d'égalité, relancer).
-3. Chaque camp choisit l'ordre des tours de ses membres (accord unanime des joueurs requis ; à la discrétion du DM pour les ennemis). Les joueurs agissent dans l'ordre établi, un à la suite de l'autre.
+3. Chaque camp choisit l'ordre des actions de ses membres (accord unanime des joueurs requis ; à la discrétion du DM pour les ennemis). Les joueurs agissent dans l'ordre établi, un à la suite de l'autre.
 
 ### Phase de début de tour
 
