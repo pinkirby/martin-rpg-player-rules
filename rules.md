@@ -62,7 +62,7 @@ Les valeurs d'une caractéristique sont comprises entre **0 et 10**. Chaque poin
 Un archétype offre l'option d'une action spéciale exclusive utilisable **une seule fois par tour** (sauf indication contraire).
 
 ### Bouncer
-- **Passif :** Les dégats reçu par un allié adjacent peuvent être rediriger sur le Bouncer.
+- **Passif :** Les dégats reçu par un allié adjacent peuvent être redirigés sur le Bouncer.
 - **Action spéciale :**
   - Réduit de `(END // 4)` les dégâts infligés par les ennemis jusqu'au prochain tour du joueur.
   - **Déstabilise** les ennemis dans un rayon de `1 + (CHR // 4)` cases.
@@ -99,10 +99,12 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | **6** | Augmente le maximum de points de mouvement de `2 + (LCK // 4)`. |
 | **7** | Double les dégats infligés de la prochaine attaque au corps à corps et aux poings. |
 | **8** | Double les dégats infligés de la prochaine attaque à distance. |
-| **9** | Double les dégats infligés par le prochain explosifs. |
+| **9** | Double les dégats infligés par le prochain explosif. |
 | **10** | Augmente le total de points d'action disponibles de 1, obtient le talent d'un allié et double les dégats infligés de la prochaine attaque |
 
 ### Cowboy
+
+- **Passif :** Lorsque le Cowboy équipe un pistolet, il peut attaquer avec immédiatement.
 - **Condition :** Avoir une main vide et une main équipée d'une arme avec un barillet.
 - **Action spéciale :** Attaque une même cible avec une précision réduite de 2 jusqu'à ce qu'une des conditions suivantes soit vérifiée :
   - `2 + (AGI // 2)` attaques ont été faites.
