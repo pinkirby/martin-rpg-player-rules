@@ -164,7 +164,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Charge le lance-grenade avec un explosif de l'inventaire.
 
 ### Spy
-- **Passif :** Les cible atteintes par une attaque silencieuse sont **marqué** `1 + (PER // 6)` fois.
+- **Passif :** Les cibles atteintes par une attaque silencieuse sont **marqué** `1 + (PER // 6)` fois.
 - **Action spéciale :**
   - Provoque la perte de l'engagement des ennemis adjacents.
   - Donne une action de mouvement gratuite immédiatement (`3 + (END // 3)` cases max).
