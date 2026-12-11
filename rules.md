@@ -168,7 +168,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 ### Soldier
 - **Passif :** Hors combat, durant un repos, permet de greffer une arme de corps à corps (1 main) de l'inventaire ou un lance-grenade sur une arme à distance à 2 mains. Cette arme est ainsi **modifiée** (autant d'armes modifiées dans l'inventaire que souhaité ; une greffe peut remplacer l'existante). Un lance-grenade n'accepte qu'un seul type d'explosif (choisi à la fabrication). La greffe peut toujours être utilisé, par n'importe qui, pour une action. Une action de recharge peut recharger un lance-grenade.
 - **Condition :** Avoir une arme modifiée équipée.
-- **Action spéciale (ne coûte pas d'action) :**
+- **Action spéciale (1 choix, ne coûte pas d'action) :**
   - Attaque avec l'arme greffée et engage la greffe
   - Lance l'explosif chargé.
   - Charge le lance-grenade avec un explosif de l'inventaire.
