@@ -188,8 +188,8 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 | Talent | Effet |
 | :--- | :--- |
 | **Clumsy** | Lorsqu'un jet de dé fait rater la cible et que le résultat du dé est pair, obtient `1 + (LCK // 4)` relances (jusqu'au maximum de relances). |
-| **Eagle Eye** | Les attaques à `6 - (PER // 3)` cases de distance ou plus ont `2 + (PER // 3)` de précision supplémentaire, rendent l'ennemi atteint **déstabilisé** et **marqué**. |
-| **Informant** | Lorsqu'un allié devient adjacent au joueur durant le tour de ce dernier, l'allié gagne `1 + (CHR // 6)` points de mouvement supplémentaires au prochain tour et inflige `3 + (CHR // 3)` dégâts supplémentaires et `1 + (CHR // 3)` sur sa prochaine attaque. **Maximum 1 buff de l'Informant par joueur.** |
+| **Eagle Eye** | Les attaques à `6 - (PER // 4)` cases de distance ou plus ont `2 + (PER // 3)` de précision supplémentaire, rendent l'ennemi atteint **déstabilisé** et **marqué**. |
+| **Informant** | Lorsqu'un allié devient adjacent durant le tour du joueur, l'allié gagne un bonus de `(CHR)` points supplémentaires dans toutes les charactéristiques jusqu'à la fin de son prochain tour (max 10 dans une charactéristique). **Maximum 1 buff de l'Informant par joueur.** |
 | **Light Foot** | Se déplacer ne provoque pas l'aggro des ennemis. Avoir toutes les mains vides donne `(END // 3)` points mouvements supplémentaires pour le tour (doit avoir les mains vide durant le déplacement) |
 | **Loot Goblin** | Permet d'effectuer `1 + (LCK // 4)` pillages supplémentaires lors d'un repos. Obtient le double du butin à la fin du combat |
 | **Long Arms** | Les armes corps à corps ont une portée accrue de 1 case. |
