@@ -45,16 +45,16 @@
 | Opportunist | Permet de faire des attaques d'opportunité | Bouner, Brawler |
 | Overconfident | Permet de porter n'importe quel arme dans une seule main | Hitman, Soldier, Brawler, Rogue |
 | Party Animal | Effet des boissons/drogues sont doublés, en loot plus | Professional Pitcher, Rummager, Spy | 
-| Quick pocket | Plus facile de lancer des objets | Professional Pitcher, Rummager, Medic |
+| Quick pocket | Plus facile de lancer des objets | Professional Pitcher, Rummager, Medic, Card Dealer |
 | Resilient | Devient furtif une fois attaqué | Rogue, Sniper, Hitman |
 | Retaliator | Permet de contre-attaquer en melee | Bouncer, Brawler |
-| Rocket Scientist | Géantes explosions, safe pour les alliés | Professional Pitcher, Rummager, Medic, Card Dealer |
+| Rocket Scientist | Géantes explosions, safe pour les alliés | Professional Pitcher, Rummager, Medic |
 | Rescuer | Lors de crises, gagne du mouvement, precision, les medkits sont meilleurs | Medic, Rummager |
 | Short Sighted | Peut tirer en melee avec les armes ranges avec bonus | Soldier, Sniper, Hitman |
 | Silent | Permet de réutiliser les armes silencieuses | Spy, Rogue |
 | Sleight of Hands | Meilleurs reloads et weapon switch | Cowboy, Soldier, Hitman, Sniper |
 | Strategist | Permet de gagner des actions | Leader, Card Dealer |
-| Versatile | Utilise des rerolls pour attaquer avec l'inventaire | Card Dealer, Soldier, Professional Pitcher |
+| Versatile | Utilise des rerolls pour attaquer avec l'inventaire | Soldier, Card Dealer, Professional Pitcher |
 
 ## Possessions de départ
 
