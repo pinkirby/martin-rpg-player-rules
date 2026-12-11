@@ -1,0 +1,557 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{array}
+\usepackage{longtable}
+
+% Marges confortables sans package externe (compatible scheme-basic)
+\setlength{\oddsidemargin}{-0.5cm}
+\setlength{\evensidemargin}{-0.5cm}
+\setlength{\textwidth}{17cm}
+\setlength{\topmargin}{-1.5cm}
+\setlength{\textheight}{24.5cm}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 2pt minus 1pt}
+\renewcommand{\arraystretch}{1.25}
+
+\renewcommand{\contentsname}{Table des mati\`eres}
+
+\title{R\`egles du jeu}
+\date{}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Cr\'eation de personnage}
+
+\begin{quote}
+\textbf{Notation math\'ematique :} L'op\'erateur \texttt{//} d\'esigne la \textbf{division enti\`ere} (arrondie vers l'entier inf\'erieur, comme en programmation / $\lfloor a / b \rfloor$). Par exemple, \texttt{7 // 2 = 3}.
+\end{quote}
+
+Chaque joueur doit faire les \textbf{3 choix} suivants pour cr\'eer son personnage :
+\begin{itemize}
+    \item \textbf{12 points} \`a distribuer dans les diff\'erentes caract\'eristiques
+    \item \textbf{1 Arch\'etype}
+    \item \textbf{1 Talent}
+\end{itemize}
+
+\subsection{Description des statistiques}
+
+\begin{tabular}{p{3.8cm} p{12.2cm}}
+\hline
+\textbf{Statistique} & \textbf{Description} \\
+\hline
+\textbf{Points de vie} & Nombre de points de d\'eg\^ats total qu'un ennemi doit infliger pour que le joueur tombe au combat. Chaque point de d\'eg\^at encaiss\'e r\'eduit le total de points de vie de 1. \`A 0 point de vie ou moins, le joueur tombe au combat. \\
+\textbf{Points d'action} & Nombre d'actions maximal qu'un joueur peut effectuer dans un m\^eme tour. \\
+\textbf{Relances} & Nombre total de relances de d\'es avec lequel le joueur commence un combat. Utilisable \`a chaque jet de d\'e pour rejouer et changer sa valeur imm\'ediatement (r\'eduit le total de 1 ; impossible \`a 0). \\
+\textbf{Points de mouvement} & Nombre total de d\'eplacements qu'un joueur peut faire lors d'un tour. Un d\'eplacement correspond \`a se d\'eplacer sur une case adjacente sur la grille de jeu. \\
+\textbf{Pr\'ecision} & Dicte la difficult\'e \`a toucher une cible au combat. \`A 0, il est impossible de toucher une cible. Chaque point en pr\'ecision augmente de 5\% la chance de toucher la cible. \\
+\hline
+\end{tabular}
+
+\subsubsection{Statistiques de base}
+
+Valeur maximale de base pour chacune des statistiques du joueur :
+
+\begin{tabular}{l c}
+\hline
+\textbf{Statistique} & \textbf{Valeur} \\
+\hline
+Points de vie & 30 \\
+Points d'action & 3 \\
+Relances & 1 \\
+Points de mouvement & 3 \\
+Pr\'ecision & 7 \\
+\hline
+\end{tabular}
+
+\subsection{Possessions de d\'epart}
+\begin{itemize}
+    \item \textbf{250 \$}
+    \item \textbf{1 Medkit}
+\end{itemize}
+
+\subsection{Inventaire}
+\begin{itemize}
+    \item 12 emplacements d'inventaire
+    \item 4 places d'\'equipement
+    \item 2 mains
+\end{itemize}
+
+\subsection{Caract\'eristiques}
+
+Les valeurs d'une caract\'eristique sont comprises entre \textbf{0 et 10}. Chaque point investi dans une caract\'eristique r\'eduit la difficult\'e des tests d'habilet\'e (voir la section \emph{Tests d'habilet\'e}).
+
+\begin{tabular}{l c p{10.5cm}}
+\hline
+\textbf{Caract\'eristique} & \textbf{Abr\'eviation} & \textbf{Effets et bonus} \\
+\hline
+\textbf{Force} & \textbf{STR} & +1 d\'eg\^at par attaque au corps \`a corps par tranche de 3 points attribu\'es (\texttt{STR // 3}). \\
+\textbf{Perception} & \textbf{PER} & Augmente la pr\'ecision du joueur de \texttt{PER // 2}. \\
+\textbf{Endurance} & \textbf{END} & +1 maximum de points de vie par point attribu\'e ; augmente les points de mouvement de \texttt{END // 3}. \\
+\textbf{Charisme} & \textbf{CHR} & R\'eduit le co\^ut d'achat des objets de 5\% par point investi ; chaque marchand rencontr\'e offre un bond de \texttt{(CHR // 4) * 10}\$ \`a d\'epenser sur sa marchandise ; augmente la valeur de revente de chaque objet poss\'ed\'e : (\texttt{Prix de revente * (1 + CHR*(0.05))}). \\
+\textbf{Intelligence} & \textbf{INT} & +1 d\'eg\^at inflig\'e par les explosifs par tranche de 3 points attribu\'es (\texttt{INT // 3}). \\
+\textbf{Agilit\'e} & \textbf{AGI} & +1 d\'eg\^at inflig\'e par les armes \`a distance par tranche de 3 points attribu\'es (\texttt{AGI // 3}). \\
+\textbf{Chance} & \textbf{LCK} & Augmente le nombre maximal de relances du joueur de \texttt{LCK // 2}. \\
+\hline
+\end{tabular}
+
+\subsection{Arch\'etypes}
+
+Un arch\'etype offre l'option d'une action sp\'eciale exclusive utilisable \textbf{une seule fois par tour} (sauf indication contraire).
+
+\subsubsection{Bouncer}
+\begin{itemize}
+    \item \textbf{Passif :} Les d\'egats re\c{c}u par un alli\'e adjacent peuvent \^etre redirig\'es sur le Bouncer.
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item R\'eduit de \texttt{(END // 4)} les d\'eg\^ats inflig\'es par les ennemis jusqu'au prochain tour du joueur.
+        \item \textbf{D\'estabilise} les ennemis dans un rayon de \texttt{1 + (CHR // 4)} cases.
+        \item Force les ennemis dans un rayon de \texttt{1 + (CHR // 4)} d'engager le Bouncer si possible.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Boxer}
+\begin{itemize}
+    \item \textbf{Passif :} Les poings inflige \texttt{2 + (STR // 3)} d\'egats.
+    \item \textbf{Condition :} Avoir les deux mains vides.
+    \item \textbf{Action sp\'eciale :} Attaque une m\^eme cible avec une pr\'ecision r\'eduite de 2 jusqu'\`a ce qu'une des conditions suivantes soit v\'erifi\'ee :
+    \begin{itemize}
+        \item \texttt{2 + (STR // 2)} attaques ont \'et\'e faites.
+        \item Une attaque subs\'equente est manqu\'ee (toute attaque faite apr\`es la toute premi\`ere).
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Brawler}
+\begin{itemize}
+    \item \textbf{Passif :} Il gagne 1 de d\'egat suppl\'ementaire par ennemi adjacent apr\`es le premier (\texttt{\# Ennemi adj. - 1}).
+    \item \textbf{Action sp\'eciale :} Attaque 2 fois avec une arme au corps \`a corps \'equip\'ee sans engager l'arme utilis\'ee ainsi.
+\end{itemize}
+
+\subsubsection{Bully}
+\begin{itemize}
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item Rend \texttt{1 + (CHR // 6)} cibles immobiles dans un rayon de \texttt{1 + (CHR // 2)} cases jusqu'au prochain tour du Bully.
+        \item \textbf{Marque} les cibles \texttt{1 + (PER // 4)} fois.
+        \item Les alli\'es dans un rayon de \texttt{1 + (CHR // 3)} cases augmentent leur pr\'ecision de \texttt{1 + (CHR // 4)} contre les cibles ennemies atteintes par cette action sp\'eciale.
+        \item \emph{Rappel :} Une cible ennemie ne peut \^etre immobilis\'ee qu'une seule fois par combat. Les immobilisations subs\'equentes sur une m\^eme cible la rendent \textbf{d\'estabilis\'ee} \`a la place.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Card Dealer}
+\begin{itemize}
+    \item N'a pas d'action sp\'eciale. Au d\'ebut de son tour, le joueur d\'ecide s'il souhaite lancer un \textbf{d10} (relances possibles). Selon le r\'esultat, il obtient le bonus ou malus suivant pour le tour actif :
+\end{itemize}
+
+\begin{tabular}{c p{14cm}}
+\hline
+\textbf{d10} & \textbf{Effet pour le tour actif} \\
+\hline
+\textbf{1} & R\'eduit le total de points d'action disponibles de 1. \\
+\textbf{2} & R\'eduit de \texttt{4 - (LCK // 4)} les points de d\'eg\^ats inflig\'es pour chacune des attaques. \\
+\textbf{3} & R\'eduit de \texttt{4 - (LCK // 4)} la pr\'ecision. \\
+\textbf{4} & Augmente la pr\'ecision du joueur de \texttt{2 + (LCK // 3)}. \\
+\textbf{5} & Restaure \texttt{2 + (LCK // 3)} points de vie au joueur. \\
+\textbf{6} & Augmente le maximum de points de mouvement de \texttt{2 + (LCK // 4)}. \\
+\textbf{7} & Double les d\'egats inflig\'es de la prochaine attaque au corps \`a corps et aux poings. \\
+\textbf{8} & Double les d\'egats inflig\'es de la prochaine attaque \`a distance. \\
+\textbf{9} & Double les d\'egats inflig\'es par le prochain explosif. \\
+\textbf{10} & Augmente le total de points d'action disponibles de 1, obtient le talent d'un alli\'e et double les d\'egats inflig\'es de la prochaine attaque \\
+\hline
+\end{tabular}
+
+\subsubsection{Cowboy}
+\begin{itemize}
+    \item \textbf{Passif :} Lorsque le Cowboy \'equipe un pistolet, il peut attaquer avec imm\'ediatement.
+    \item \textbf{Condition :} Avoir une main vide et une main \'equip\'ee d'une arme avec un barillet.
+    \item \textbf{Action sp\'eciale :} Attaque une m\^eme cible avec une pr\'ecision r\'eduite de 2 jusqu'\`a ce qu'une des conditions suivantes soit v\'erifi\'ee :
+    \begin{itemize}
+        \item \texttt{2 + (AGI // 2)} attaques ont \'et\'e faites.
+        \item Une attaque subs\'equente est manqu\'ee (toute attaque faite apr\`es la toute premi\`ere).
+        \item Le barillet est vide.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Hitman}
+\begin{itemize}
+    \item \textbf{Passif :} \`A la fin de son tour, s'il n'a pas d'objectif en cours, un ennemi al\'eatoire devient son objectif. Lorsqu'il elimine son objectif, il d\'egage toutes ses armes \'equip\'ees, gagne 1 action (il peut refaire son action sp\'eciale si elle \'etait utilis\'ee) \textbf{(Maximum 1 fois par tour)}.
+    \item \textbf{Action sp\'eciale (au choix) :}
+    \begin{itemize}
+        \item Recharge 2 armes \'equip\'ees.
+        \item Attaque avec chacune des armes \'equip\'ees.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Leader}
+\begin{itemize}
+    \item \textbf{Passif :} Peut toujours d\'epenser une action pour donner une action \`a un alli\'e adjacent.
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item Cible \texttt{(CHR // 3)} alli\'es dans un rayon de \texttt{1 + (CHR // 2)} cases.
+        \item D\'esengage les armes \'equip\'ees des alli\'es cibl\'es.
+        \item Redonne le maximum de points de mouvement du joueur.
+        \item Chaque joueur cibl\'e effectue son action (dans l'ordre \'etabli par le Leader)
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Medic}
+\begin{itemize}
+    \item \textbf{Passif :} Obtient le double de medkit/bandage/vitamines lorsqu'il en aquiert. Utiliser un medkit/bandage/vitamines sur un alli\'e adjacent ne co\^ute pas d'action. Peut restaurer au-del\`a du maximum de points de vie. Le surplus est divis\'e en deux (rounded down) et forme des points de vie temporaires suppl\'ementaires et se retire \`a la fin du tour du joueur restaur\'e.
+    \item \textbf{Action sp\'eciale (au choix) :}
+    \begin{itemize}
+        \item Stabilise un alli\'e et lui donne \texttt{1 + (INT // 2)} points de vie.
+        \item Charge un pistolet r\'eg\'en\'erateur d'un medkit/bandage/vitamines, tire sur une cible alli\'ee (jet de pr\'ecision requis pour toucher). Si touch\'ee, la cible regagne les points de vie de l'objet charg\'e + \texttt{1 + (INT // 2)} points de vie.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Professional Pitcher}
+\begin{itemize}
+    \item \textbf{Passif :} Lance les objets avec une port\'ee accrue de \texttt{1 + (STR // 4)} cases. Peut toujours lancer n'importe quel type d'objet (sauf des munitions) pour infliger \texttt{2 + (STR // 3)} d\'egats \`a une cible.
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item \'Equipe jusqu'\`a un objet dans 2 mains libres.
+        \item Lance un objet \'equip\'e.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Rogue}
+\begin{itemize}
+    \item \textbf{Passif :} Imm\'ediatemment apr\`es son action sp\'ecial, il n'engage pas l'ennemi attaqu\'e s'il se d\'eplace pour sa prochaine action.
+    \item \textbf{Condition :} Ne pas \^etre engag\'e ou payer 1 action suppl\'ementaire.
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item Se d\'eplace jusqu'\`a 2 cases vers un ennemi imm\'ediatement (le d\'eplacement doit se terminer adjacent \`a un ennemi).
+        \item Attaque un ennemi avec une arme de corps \`a corps \`a 1 main, le d\'egat de base de l'attaque est la somme des deux armes (c.-\`a-c) \'equip\'ees. Les d\'egats inflig\'es sont doubl\'es.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Rummager}
+\begin{itemize}
+    \item \textbf{Passif :} Hors combat, peut faire l'action de fouiller jusqu'\`a \texttt{1 + (LCK // 2)} fois entre chaque repos court au lieu d'une seule.
+    \item \textbf{Condition :} Ne pas avoir l'aggro
+    \item \textbf{Action sp\'eciale (au choix) :}
+    \begin{itemize}
+        \item Fait l'action de fouiller durant le combat
+        \item Fabrique et \'equipe une grenade improvis\'ee dans une main libre : co\^ute \texttt{10 - (INT // 3)} balles et inflige autant de d\'eg\^ats qu'une dynamite standard.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Sniper}
+\begin{itemize}
+    \item \textbf{Passif :} Lorsqu'il obtient 1 sur un jet de pr\'ecision, gagne 1 relance qu'il peut utiliser imm\'ediatement.
+    \item \textbf{Condition :} Ne pas \^etre engag\'e par un ennemi.
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item Attaque avec une arme \`a un coup (\emph{Single shot}) avec un bonus de pr\'ecision temporaire de \texttt{1 + (PER // 4)} pour l'attaque et double les d\'egats inflig\'es de l'attaque.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Soldier}
+\begin{itemize}
+    \item \textbf{Passif :} Hors combat, durant un repos, permet de greffer une arme de corps \`a corps (1 main) de l'inventaire ou un lance-grenade sur une arme \`a distance \`a 2 mains. Cette arme est ainsi \textbf{modifi\'ee} (autant d'armes modifi\'ees dans l'inventaire que souhait\'e ; une greffe peut remplacer l'existante). Un lance-grenade n'accepte qu'un seul type d'explosif (choisi \`a la fabrication). La greffe peut toujours \^etre utilis\'e, par n'importe qui, pour une action. Une action de recharge peut recharger un lance-grenade.
+    \item \textbf{Condition :} Avoir une arme modifi\'ee \'equip\'ee.
+    \item \textbf{Action sp\'eciale (ne co\^ute pas d'action) :}
+    \begin{itemize}
+        \item Attaque avec l'arme greff\'ee et engage la greffe
+        \item Lance l'explosif charg\'e.
+        \item Charge le lance-grenade avec un explosif de l'inventaire.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Spy}
+\begin{itemize}
+    \item \textbf{Passif :} Les cibles atteintes par une attaque silencieuse sont \textbf{marqu\'e} \texttt{1 + (PER // 6)} fois.
+    \item \textbf{Action sp\'eciale :}
+    \begin{itemize}
+        \item Provoque la perte de l'engagement des ennemis adjacents.
+        \item Donne une action de mouvement gratuite imm\'ediatement (\texttt{3 + (END // 3)} cases max).
+        \item Provoque la perte de l'aggro pour le tour.
+        \item Rend la prochaine attaque silencieuse (ne provoque pas l'aggro des ennemis).
+    \end{itemize}
+\end{itemize}
+
+\subsection{Talents}
+
+\begin{longtable}{p{3.4cm} p{12.6cm}}
+\hline
+\textbf{Talent} & \textbf{Effet} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Talent} & \textbf{Effet} \\
+\hline
+\endhead
+\hline
+\endfoot
+\textbf{Clumsy} & Lorsqu'un jet de d\'e fait rater la cible et que le r\'esultat du d\'e est pair, obtient \texttt{1 + (LCK // 4)} relances (jusqu'au maximum de relances). \\
+\textbf{Eagle Eye} & Les attaques \`a \texttt{6 - (PER // 3)} cases de distance ou plus ont \texttt{2 + (PER // 3)} de pr\'ecision suppl\'ementaire, rendent l'ennemi atteint \textbf{d\'estabilis\'e} et \textbf{marqu\'e}. \\
+\textbf{Informant} & Lorsqu'un alli\'e devient adjacent au joueur durant le tour de ce dernier, l'alli\'e gagne \texttt{1 + (CHR // 6)} points de mouvement suppl\'ementaires au prochain tour et inflige \texttt{3 + (CHR // 3)} d\'eg\^ats suppl\'ementaires et \texttt{1 + (CHR // 3)} sur sa prochaine attaque. \textbf{Maximum 1 buff de l'Informant par joueur.} \\
+\textbf{Light Foot} & Se d\'eplacer ne provoque pas l'aggro des ennemis. Avoir toutes les mains vides donne \texttt{(END // 3)} points mouvements suppl\'ementaires pour le tour (doit avoir les mains vide durant le d\'eplacement) \\
+\textbf{Loot Goblin} & Permet d'effectuer \texttt{1 + (LCK // 4)} pillages suppl\'ementaires lors d'un repos. Obtient le double du butin \`a la fin du combat \\
+\textbf{Long Arms} & Les armes corps \`a corps ont une port\'ee accrue de 1 case. \\
+\textbf{Lucky Bastard} & Augmente de \texttt{1 + (LCK // 6)} le nombre de faces du d\'e provoquant un coup critique (ex. : 7 en Chance = critiques sur 18, 19, 20). \\
+\textbf{Maniac} & En attaquant avec une arme au corps \`a corps \`a 2 mains, peut attaquer jusqu'\`a \texttt{1 + (STR // 4)} cibles suppl\'ementaires \`a port\'ee. \textbf{Maximum 1 attaque dans le tour} \\
+\textbf{Opportunist} & Lorsqu'un ennemi se d\'esengage du joueur, celui-ci peut faire une action d'attaque avec une arme au corps \`a corps disponible (m\^eme si engag\'ee) ou avec son poing s'il est disponible. \\
+\textbf{Overconfident} & Permet de porter n'importe quelle arme dans une seule main. Si l'arme n\'ecessite normalement 2 mains, sa pr\'ecision est r\'eduite de \texttt{3 - (PER // 3)}. \\
+\textbf{Party Animal} & Peut consommer ou donner une boisson ou drogue gratuitement (sans utiliser d'action) \textbf{Maximum 1 fois par tour}. Les bonus des boissons et drogues consomm\'ees, offertes ou lanc\'e \`a un alli\'e sont doubl\'es. Re\c{c}oit le double lorsqu'une boisson ou drogue est obtenue. \\
+\textbf{Quick Pocket} & Obtient une main suppl\'ementaire utilisable exclusivement pour lancer des objets ou \'equiper un explosif (pas d'arme). Permet d'effectuer gratuitement jusqu'\`a \textbf{1 action par tour} parmi : utiliser un consommable sur soi-m\^eme, utiliser un consommable sur un alli\'e adjacent, ou donner un objet \`a un alli\'e adjacent. \\
+\textbf{Resilient} & Lorsque le joueur se fait infliger des d\'egats, il peut imm\'ediatemment perdre l'aggro et ne plus \^etre engag\'e par les ennemis adjacents \\
+\textbf{Retaliator} & La premi\`ere fois apr\`es son tour, lorsqu'il se fait attaquer par un ennemi engag\'e, il peut effectuer une contre-attaque avec une arme au corps \`a corps disponible (m\^eme si engag\'ee) ou avec son poing s'il est disponible. \\
+\textbf{Rocket Scientist} & Augmente le rayon d'impact des explosifs de \texttt{LCK // 3 - LCK // 9}. Le joueur et ses alli\'es sont immunis\'es aux explosifs durant le tour du joueur. Re\c{c}oit le double d'explosifs lorsqu'il en obtient. \\
+\textbf{Rescuer} & Lorsqu'un alli\'e a moins de la moiti\'e de son maximum de points de vie, le joueur gagne \texttt{2 + (END // 3)} points de mouvement suppl\'ementaires et \texttt{2 + (PER // 3)} de pr\'ecision pour le tour. Les effets des medkits sont doubl\'es. Le prochain medkit perdu n'est pas retir\'e de l'inventaire. \\
+\textbf{Short Sighted} & Les armes \`a distance peuvent atteindre les cibles ennemies adjacentes. Lorsqu'il cible un ennemi adjacent avec une arme \`a distance \`a 2 mains, il peut attaquer imm\'ediatement autre une cible \`a port\'ee avec la m\^eme arme. \textbf{Maximum 1 fois par tour} \\
+\textbf{Silent} & Lorsque le joueur n'a pas l'aggro, les attaques silencieuses n'engagent pas les armes utilis\'ees. \textbf{Maximum 1 fois par tour} \\
+\textbf{Sleight of Hands} & Peut d\'es\'equiper et \'equiper une arme pour 1 action au lieu de 2. Une fois par tour, peut faire 2 actions de recharge imm\'ediatement au co\^ut d'une action. Lorsqu'un chargeur ou barillet est vide, permet de faire une action de recharge gratuite imm\'ediatement. \\
+\textbf{Strategist} & S'il termine son tour avec au moins 1 point d'action disponible et n'avait pas d\'ej\`a de point d'action suppl\'ementaire de ce talent ce tour-ci, il gagne 2 points d'action suppl\'ementaires au prochain tour. \\
+\textbf{Versatile} & Lorsque 2 type d'armes diff\'erents (corps \`a corps, \`a distance, explosifs, main vide) sont \'equip\'es, peut au co\^ut d'une action et une relance, attaquer avec une arme \`a 1 main de l'inventaire ou lancer un objet/explosif de l'inventaire. \textbf{Maximum 1 fois par tour} \\
+\end{longtable}
+
+\section{R\`egles}
+
+\subsection{Lexique et r\`egles additionnelles}
+
+\begin{itemize}
+    \item \textbf{Adjacence :} Deux entit\'es ou cases sont consid\'er\'ees comme \textbf{adjacentes} si elles se touchent orthogonalement (haut, bas, gauche, droite).
+    \item \textbf{\`A couvert :} Lorsqu'un joueur est \`a couvert d'un ennemi, cet ennemi perd 5 points de pr\'ecision en attaquant ce joueur.
+    \item \textbf{Engager une arme :} Consiste \`a \emph{tap} (tourner/incliner) la carte correspondant \`a la main qui tient l'arme.
+    \item \textbf{Engagement d'ennemi :} \^Etre adjacent \`a un ennemi et attaquer, s'\^etre fait attaquer ou terminer son mouvement adjacent \`a cet ennemi.
+    \item \textbf{\'Equipement en main :} Une seule arme \'equip\'ee par main.
+    \item \textbf{Attaque de m\^el\'ee :} Toujours silencieuse.
+    \item \textbf{Arme \`a distance :} Ne peut pas attaquer les ennemis adjacents (sauf exceptions explicitement pr\'evues).
+    \item \textbf{D\'eplacement et espace :} Deux joueurs ne peuvent pas occuper la m\^eme case.
+    \item \textbf{\'Etat critique :} Lorsqu'un joueur perd tous ses points de vie, il tombe en \'etat critique. Il doit lancer un d\'e 20 \`a chaque tour et obtenir un r\'esultat sup\'erieur \`a 15 pour se relever. En \'etat critique, le joueur a 3 chances de se relever avant de perdre son personnage d\'efinitivement. Un alli\'e stabilis\'e revient avec 1 point de vie.
+    \item \textbf{D\'estabilis\'e :} R\'eduit de 1 tout ce qui est mentionn\'e sur la cible : \textbf{-1 d\'eg\^at inflig\'e}, \textbf{-1 point de mouvement} et \textbf{-1 en pr\'ecision}.
+    \item \textbf{Marqu\'e :} un ennemi marqu\'e se fait inflig\'e 3 de d\'egats suppl\'ementaires (par marque) la prochaine fois qu'il se fait inflig\'e du d\'egat. Le cas \'ech\'eant, il retire ses marques ensuite. Un d\'egat de marque ne peut pas \^etre modifi\'e ou doubl\'e. Un ennemi peut avoir plusieurs marques \`a la fois.
+    \item \textbf{Vente d'objets :} Valeur de revente de base = Co\^ut de l'objet // 2.
+    \item \textbf{Lecture des r\`egles :} \`A tout moment, un joueur peut lire les r\`egles du jeu, m\^eme au risque de \guillemotleft~casser la vibe~\guillemotright, sauf si son INT est strictement inf\'erieur \`a 0 (ses capacit\'es cognitives ne lui permettent pas de comprendre les r\`egles).
+\end{itemize}
+
+\subsection{Hors combat}
+
+\subsubsection{Tests d'habilet\'e (\emph{Skill check})}
+
+Le DM choisit la caract\'eristique test\'ee et la difficult\'e. Le r\'esultat minimal du d\'e est r\'eduit de \texttt{Caract\'eristique // 4} (un test \emph{Impossible} ne peut pas \^etre r\'eduit).
+
+\begin{tabular}{l c l}
+\hline
+\textbf{Difficult\'e} & \textbf{Minimum requis de base} & \textbf{Formule avec caract\'eristique} \\
+\hline
+\textbf{Facile} & 6 & \texttt{6 - (Caract\'eristique // 4)} \\
+\textbf{Moyen} & 11 & \texttt{11 - (Caract\'eristique // 4)} \\
+\textbf{Difficile} & 16 & \texttt{16 - (Caract\'eristique // 4)} \\
+\textbf{Impossible} & 20 & 20 (non r\'eductible) \\
+\hline
+\end{tabular}
+
+\emph{Exemple :} Un test de Force (difficult\'e Moyenne) avec 6 en Force demande \texttt{11 - (6 // 4) = 11 - 1 = 10}.
+
+\subsubsection{Repos}
+
+Durant un repos, un joueur peut :
+\begin{itemize}
+    \item Remplir tous les chargeurs et barillets de ses armes.
+    \item \'Equiper et d\'es\'equiper n'importe quelle combinaison d'armes autant de fois qu'il le souhaite.
+    \item Effectuer une action de fouille (selon les conditions du type de repos).
+\end{itemize}
+
+\begin{tabular}{p{2.6cm} p{6.4cm} p{6.4cm}}
+\hline
+\textbf{Type de repos} & \textbf{Conditions} & \textbf{Soins et \'echanges} \\
+\hline
+\textbf{Repos court} & Autoris\'e par le DM ; uniquement apr\`es un combat ; \textbf{maximum 1 par combat} (entre deux combats). & Restaure le tiers (arrondi \`a l'entier sup\'erieur) des points de vie. Peut faire 1 fouille. \\
+\textbf{Repos long} & Uniquement dans certains endroits d\'etermin\'es par le DM (ex. : motel). & Restaure tous les points de vie. Permet l'\'echange libre d'objets entre joueurs. \\
+\hline
+\end{tabular}
+
+\subsubsection{Fouiller}
+
+Lancer un \textbf{d10} pour ajouter des objets \`a l'inventaire :
+
+\begin{tabular}{c l}
+\hline
+\textbf{d10} & \textbf{Objets obtenus} \\
+\hline
+\textbf{1} & Rien \\
+\textbf{2} & 1 Roche \\
+\textbf{3} & 3 Balles standards \\
+\textbf{4} & 6 Balles standards \\
+\textbf{5} & 1 Consommable \\
+\textbf{6} & 2 Munitions uniques \\
+\textbf{7} & 1 Medkit \\
+\textbf{8} & 1 B\^aton de dynamite \\
+\textbf{9} & 10 \$ \\
+\textbf{10} & 20 \$ \\
+\hline
+\end{tabular}
+
+\begin{itemize}
+    \item \textbf{Consommables :} Bandage, Cola, Stimulant, Adrenaline.
+    \item \textbf{Munitions uniques :} Cartouche de shotgun, Balle longue port\'ee, Carreau, Fl\`eche.
+\end{itemize}
+
+\subsection{En combat}
+
+\subsubsection{Ordre des tours}
+
+\begin{enumerate}
+    \item Il y a deux camps : \textbf{Alli\'es} et \textbf{Ennemis}.
+    \item Le DM et un joueur lancent chacun un d\'e. Le camp le plus \'elev\'e commence (en cas d'\'egalit\'e, relancer).
+    \item Chaque camp choisit l'ordre des tours de ses membres (accord unanime des joueurs requis ; \`a la discr\'etion du DM pour les ennemis). Les joueurs agissent dans l'ordre \'etabli, un \`a la suite de l'autre.
+\end{enumerate}
+
+\subsubsection{Phase de d\'ebut de tour}
+
+\begin{itemize}
+    \item Regagne le maximum de \textbf{points d'action}.
+    \item Regagne le maximum de \textbf{points de mouvement}.
+    \item \textbf{D\'esengage} ses armes engag\'ees.
+\end{itemize}
+
+\subsubsection{Actions (1 point d'action par action)}
+
+\paragraph{1. Attaquer}
+\begin{itemize}
+    \item Engage une arme \'equip\'ee (en tournant la carte de la main correspondante) ou donne un coup de poing avec une main vide.
+    \item Cible un ennemi \`a port\'ee et effectue un \textbf{jet de pr\'ecision} (1 jet par cible pour un explosif).
+    \item Si r\'eussi, inflige les d\'eg\^ats calcul\'es. Si une arme \`a munition est utilis\'ee, retire 1 munition imm\'ediatement.
+\end{itemize}
+
+\textbf{Jet de pr\'ecision (d20)}
+\begin{itemize}
+    \item \textbf{Succ\`es :} Si la pr\'ecision est sup\'erieure \`a 0, un r\'esultat compris entre \texttt{21 - Pr\'ecision} et \texttt{20} (soit un nombre de faces \'egal \`a la valeur de pr\'ecision). Si la pr\'ecision est \`a 0, aucun succ\`es n'est possible.
+    \item \textbf{1 naturel :} Toujours un \'echec.
+    \item \textbf{20 naturel :} Toujours un succ\`es et un \textbf{coup critique}.
+    \item \textbf{Armes \`a distance :} Ne peuvent pas atteindre les cibles adjacentes (sauf exception).
+    \item \textbf{Arme de corps \`a corps :} Pr\'ecision accrue de +2.
+\end{itemize}
+
+\textbf{Port\'ee (\emph{Range})}
+
+\begin{tabular}{l l}
+\hline
+\textbf{Type / Arme} & \textbf{Port\'ee} \\
+\hline
+\textbf{Pistolet} & 5 cases \\
+\textbf{Shotgun} & 3 cases \\
+\textbf{M\^el\'ee} & 1 case \\
+\textbf{Rifle} & 9 cases \\
+\textbf{Crossbow} & 6 cases \\
+\textbf{Lancer} & 3 cases \\
+\hline
+\end{tabular}
+
+\textbf{Coup critique et d\'eg\^ats}
+\begin{itemize}
+    \item \textbf{Coup critique :} Double les d\'eg\^ats inflig\'es de l'attaque en cours.
+\end{itemize}
+
+\begin{tabular}{p{3.2cm} p{5.5cm} p{6.8cm}}
+\hline
+\textbf{Type d'attaque} & \textbf{Formule de d\'eg\^ats} & \textbf{Notes} \\
+\hline
+\textbf{Corps \`a corps} & D\'eg\^ats de l'arme + \texttt{(STR // 3)} & Toujours silencieuse. \\
+\textbf{Coup de poing} & 1 + \texttt{(STR // 3)} & Main vide. \\
+\textbf{\`A distance} & D\'eg\^ats de l'arme + \texttt{(AGI // 3)} & Ne peut pas atteindre une cible adjacente. \\
+\textbf{Explosifs} & D\'eg\^ats de l'explosif + \texttt{(INT // 3)} & Rayon d'explosion par d\'efaut : 1 cases (+ la case de l'explosif) \\
+\hline
+\end{tabular}
+
+\textbf{Aggro}
+
+Un joueur gagne le statut d'\textbf{aggro} si :
+\begin{itemize}
+    \item Il attaque avec une arme (non silencieuse).
+    \item Il attaque un ennemi adjacent.
+    \item Un objet lanc\'e attaque un ennemi.
+    \item Il se d\'eplace de \textbf{3 cases ou plus}.
+\end{itemize}
+
+Un ennemi est forc\'e d'attaquer uniquement les joueurs ayant l'aggro s'il y en a.
+
+\paragraph{2. Recharger}
+\begin{itemize}
+    \item Retire le chargeur d'une arme \'equip\'ee et place un nouveau chargeur dans cette arme ; \textbf{ou}
+    \item Remplit un chargeur de son inventaire de \texttt{2 + (LCK // 4)} balles (jusqu'\`a ce qu'il soit plein) et le place dans l'arme si aucun chargeur n'y est pr\'esent ; \textbf{ou}
+    \item Remplit une arme \'equip\'ee de \texttt{2 + (LCK // 4)} munitions (jusqu'\`a ce qu'elle soit pleine).
+\end{itemize}
+
+\paragraph{3. Se d\'eplacer}
+\begin{itemize}
+    \item D\'epense jusqu'\`a son maximum de points de mouvement et se d\'eplace d'autant de cases
+\end{itemize}
+
+\paragraph{4. \'Equiper une arme ou un objet}
+\begin{itemize}
+    \item Prend un objet de son inventaire et le place dans une main vide disponible (d\'esengage l'arme le cas \'ech\'eant).
+\end{itemize}
+
+\paragraph{5. D\'es\'equiper une arme ou un objet}
+\begin{itemize}
+    \item Place un objet \'equip\'e d'une main vers l'inventaire.
+\end{itemize}
+
+\paragraph{6. Consommer un objet}
+\begin{itemize}
+    \item Retire l'objet de l'inventaire et applique son effet sur soi ou sur un alli\'e adjacent.
+\end{itemize}
+
+\paragraph{7. Se d\'esengager}
+\begin{itemize}
+    \item Lance un \textbf{d20} : se d\'esengage des ennemis adjacents si le r\'esultat est sup\'erieur \`a \texttt{10 - (END // 3)}.
+    \item \emph{Engagement :} Un joueur ou ennemi qui attaque et est adjacent \`a une cible est \textbf{engag\'e} (pour un ennemi, cela requiert qu'il ait attaqu\'e la cible au moins une fois en \'etant adjacent). Un joueur engag\'e par un ennemi ne peut plus bouger tant qu'il est engag\'e par cet ennemi.
+\end{itemize}
+
+\paragraph{8. Stabiliser un alli\'e}
+\begin{itemize}
+    \item Rel\`eve un alli\'e tomb\'e au combat et lui donne 1 point de vie.
+\end{itemize}
+
+\paragraph{9. Donner un objet}
+\begin{itemize}
+    \item Donne un objet de l'inventaire ou \'equip\'e \`a un joueur adjacent (plac\'e dans l'inventaire de la cible).
+\end{itemize}
+
+\paragraph{10. Prendre un objet}
+\begin{itemize}
+    \item Prend un objet de l'inventaire ou \'equip\'e d'un alli\'e adjacent (avec son consentement) et le place dans l'inventaire ou une main vide (d\'esengag\'e).
+\end{itemize}
+
+\paragraph{11. Lancer un objet}
+\begin{itemize}
+    \item Lance un objet \'equip\'e \`a une port\'ee de 3 cases. Si c'est un consommable lanc\'e sur un alli\'e, celui-ci gagne directement ses effets.
+    \item Un objet lanc\'e qui n'a pas explos\'e ni \'et\'e consomm\'e est au sol.
+\end{itemize}
+
+\paragraph{12. Ramasser un objet}
+\begin{itemize}
+    \item Rammasser un objet au sol sur la case du joueur.
+\end{itemize}
+
+\paragraph{13. Perdre l'aggro}
+\textbf{Condition :} Ne pas \^etre engag\'e
+\begin{itemize}
+    \item Fait perdre le statut d'aggro au joueur.
+\end{itemize}
+
+\paragraph{14. Action contextuelle}
+\begin{itemize}
+    \item Action cr\'eative \`a la discr\'etion du DM.
+\end{itemize}
+
+\subsubsection{Phase de fin de tour}
+
+\begin{itemize}
+    \item Perd les malus actifs du tour.
+    \item Un joueur peut choisir de prendre l'aggro.
+\end{itemize}
+
+\subsection{Butin (\emph{Loot})}
+
+\`A la discr\'etion du DM \`a la fin d'un combat.
+
+\end{document}
