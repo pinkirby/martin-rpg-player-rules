@@ -249,7 +249,7 @@ Durant un repos, un joueur peut :
 
 ### Fouiller
 
-Lancer un **d8** pour ajouter des objets à l'inventaire :
+Lancer un **d10** pour ajouter des objets à l'inventaire :
 
 | d10 | Objets obtenus |
 | :---: | :--- |
@@ -358,7 +358,7 @@ Un ennemi est forcé d'attaquer uniquement les joueurs ayant l'aggro s'il y en a
 - Prend un objet de l'inventaire ou équipé d'un allié adjacent (avec son consentement) et le place dans l'inventaire ou une main vide (désengagé).
 
 #### 11. Lancer un objet
-- Lance un objet équipé à une portée de 4 cases. Si c'est un consommable lancé sur un allié, celui-ci gagne directement ses effets.
+- Lance un objet équipé à une portée de 3 cases. Si c'est un consommable lancé sur un allié, celui-ci gagne directement ses effets.
 - Un objet lancé qui n'a pas explosé ni été consommé est au sol.
 
 #### 12. Ramasser un objet
