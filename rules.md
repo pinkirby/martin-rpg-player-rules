@@ -214,7 +214,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 - **Déplacement et espace :** Deux joueurs ne peuvent pas occuper la même case.
 - **État critique :** Lorsqu'un joueur perd tous ses points de vie, il tombe en état critique. Il doit lancer un dé 20 à chaque tour et obtenir un résultat supérieur à 15 pour se relever. En état critique, le joueur a 3 chances de se relever avant de perdre son personnage définitivement. Un allié stabilisé revient avec 1 point de vie.
 - **Déstabilisé :** Réduit de 1 tout ce qui est mentionné sur la cible : **-1 dégât infligé**, **-1 point de mouvement** et **-1 en précision**.
-- **Marqué :** un ennemi marqué se fait infligé 3 de dégats supplémentaires (par marque) la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire ses marques ensuite. Un dégat de marque ne peut pas être modifié ou doublé. Un ennemi peut avoir plusieurs marque à la fois.
+- **Marqué :** un ennemi marqué se fait infligé 3 de dégats supplémentaires (par marque) la prochaine fois qu'il se fait infligé du dégat. Le cas échéant, il retire ses marques ensuite. Un dégat de marque ne peut pas être modifié ou doublé. Un ennemi peut avoir plusieurs marques à la fois.
 - **Vente d'objets :** Valeur de revente de base = Coût de l'objet // 2.
 - **Lecture des règles :** À tout moment, un joueur peut lire les règles du jeu, même au risque de « casser la vibe », sauf si son INT est strictement inférieur à 0 (ses capacités cognitives ne lui permettent pas de comprendre les règles).
 
