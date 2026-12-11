@@ -58,8 +58,5 @@
 
 ## Possessions de départ
 
-- **20 $**
-- **1 arme à distance** (au choix)
-- **1 arme de mêlée** (au choix)
-- **3 chargeurs remplis** (6 balles chacun)
+- **250$**
 - **1 Medkit**

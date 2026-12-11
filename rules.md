@@ -36,10 +36,7 @@ Valeur maximale de base pour chacune des statistiques du joueur :
 
 ## Possessions de départ
 
-- **20 $**
-- **1 arme à distance** (au choix)
-- **1 arme de mêlée** (au choix)
-- **3 chargeurs remplis** (6 balles chacun)
+- **250 $**
 - **1 Medkit**
 
 ---
@@ -127,10 +124,10 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Chaque joueur ciblé effectue son action (dans l'ordre établi par le Leader)
 
 ### Medic
-- **Passif :** Obtient le double de medkit lorsqu'il en aquiert. Utiliser un medkit sur un allié adjacent ne coûte pas d'action. Peut restaurer au-delà du maximum de points de vie. Le surplus est divisé en deux (rounded down) et forme des points de vie temporaires supplémentaires et se retire à la fin du tour du joueur restauré.
+- **Passif :** Obtient le double de medkit/bandage/vitamines lorsqu'il en aquiert. Utiliser un medkit/bandage/vitamines sur un allié adjacent ne coûte pas d'action. Peut restaurer au-delà du maximum de points de vie. Le surplus est divisé en deux (rounded down) et forme des points de vie temporaires supplémentaires et se retire à la fin du tour du joueur restauré.
 - **Action spéciale (au choix) :**
   - Stabilise un allié et lui donne `1 + (INT // 2)` points de vie.
-  - Converti un medkit en pistolet régénérateur et tire sur une cible alliée (jet de précision requis pour toucher). Si touchée, la cible regagne les points de vie d'un medkit standard + `1 + (INT // 2)` points de vie.
+  - Charge un pistolet régénérateur d'un medkit/bandage/vitamines, tire sur une cible alliée (jet de précision requis pour toucher). Si touchée, la cible regagne les points de vie de l'objet chargé + `1 + (INT // 2)` points de vie.
 
 ### Professional Pitcher
 - **Passif :** Lance les objets avec une portée accrue de `1 + (STR // 4)` cases. Peut toujours lancer n'importe quel type d'objet (sauf des munitions) pour infliger `2 + (STR // 3)` dégats à une cible. 
@@ -254,17 +251,20 @@ Durant un repos, un joueur peut :
 
 Lancer un **d8** pour ajouter des objets à l'inventaire :
 
-| d8 | Objets obtenus |
+| d10 | Objets obtenus |
 | :---: | :--- |
-| **1** | 3 Balles standards |
-| **2** | 6 Balles standards |
-| **3** | Boisson/drogue |
-| **4** | 2 Munitions uniques |
-| **5** | 1 Medkit |
-| **6** | 1 Bâton de dynamite |
-| **7** | 1 $ |
-| **8** | 3 $ |
+| **1** | Rien |
+| **2** | 1 Roche |
+| **3** | 3 Balles standards |
+| **4** | 6 Balles standards |
+| **5** | 1 Consommable |
+| **6** | 2 Munitions uniques |
+| **7** | 1 Medkit |
+| **8** | 1 Bâton de dynamite |
+| **9** | 10 $ |
+| **10** | 20 $ |
 
+**Consommables :** Bandage, Cola, Stimulant, Adrenaline.
 **Munitions uniques :** Cartouche de shotgun, Balle longue portée, Carreau, Flèche.
 
 ---
