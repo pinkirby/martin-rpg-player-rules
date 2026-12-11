@@ -41,6 +41,14 @@ Valeur maximale de base pour chacune des statistiques du joueur :
 
 ---
 
+## Inventaire
+
+- 12 emplacements d'inventaire
+- 4 places d'équipement
+- 2 mains
+
+---
+
 ## Caractéristiques
 
 Les valeurs d'une caractéristique sont comprises entre **0 et 10**. Chaque point investi dans une caractéristique réduit la difficulté des tests d'habileté (voir la section *Tests d'habileté*).
@@ -146,7 +154,7 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 
 ### Rummager
 - **Passif :** Hors combat, peut faire l'action de fouiller jusqu'à `1 + (LCK // 2)` fois entre chaque repos court au lieu d'une seule.
-- **Condition :** Être à couvert
+- **Condition :** Ne pas avoir l'aggro
 - **Action spéciale :**
   - Fait l'action de fouiller durant le combat
   - Fabrique et équipe une grenade improvisée dans une main libre : coûte `10 - (INT // 3)` balles et inflige autant de dégâts qu'une dynamite standard.
@@ -207,7 +215,8 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
 
 ## Lexique et règles additionnelles
 
-- **Adjacence :** Deux entités ou cases sont considérées comme **adjacentes** si elles se touchent orthogonalement (haut, bas, gauche, droite)
+- **Adjacence :** Deux entités ou cases sont considérées comme **adjacentes** si elles se touchent orthogonalement (haut, bas, gauche, droite).
+- **À couvert :** Lorsqu'un joueur est à couvert d'un ennemi, cet ennemi perd 5 points de précision en attaquant ce joueur.
 - **Engager une arme :** Consiste à *tap* (tourner/incliner) la carte correspondant à la main qui tient l'arme.
 - **Engagement d'ennemi :** Être adjacent à un ennemi et attaquer, s'être fait attaquer ou terminer son mouvement adjacent à cet ennemi.
 - **Équipement en main :** Une seule arme équipée par main.
