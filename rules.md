@@ -264,8 +264,8 @@ Lancer un **d8** pour ajouter des objets à l'inventaire :
 | **9** | 10 $ |
 | **10** | 20 $ |
 
-**Consommables :** Bandage, Cola, Stimulant, Adrenaline.
-**Munitions uniques :** Cartouche de shotgun, Balle longue portée, Carreau, Flèche.
+- **Consommables :** Bandage, Cola, Stimulant, Adrenaline.
+- **Munitions uniques :** Cartouche de shotgun, Balle longue portée, Carreau, Flèche.
 
 ---
 
