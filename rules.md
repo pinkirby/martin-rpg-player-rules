@@ -153,11 +153,11 @@ Un archétype offre l'option d'une action spéciale exclusive utilisable **une s
   - Attaque un ennemi avec une arme de corps à corps à 1 main, le dégat de base de l'attaque est la somme des deux armes (c.-à-c) équipées. Les dégats infligés sont doublés.
 
 ### Rummager
-- **Passif :** Hors combat, peut faire l'action de fouiller jusqu'à `1 + (LCK // 2)` fois entre chaque repos court au lieu d'une seule.
+- **Passif :** Hors combat, peut faire l'action de fouiller jusqu'à `1 + (LCK // 2)` fois après chaque repos court au lieu d'une seule.
 - **Condition :** Ne pas avoir l'aggro
 - **Action spéciale (au choix) :**
   - Fait l'action de fouiller durant le combat
-  - Fabrique et équipe une grenade improvisée dans une main libre : coûte `10 - (INT // 3)` balles et inflige autant de dégâts qu'une dynamite standard.
+  - Fabrique et équipe une grenade improvisée dans une main libre : coûte `10 - (LCK // 2)` munitions et inflige autant de dégâts qu'une dynamite standard.
 
 ### Sniper
 - **Passif :** Lorsqu'il obtient 1 sur un jet de précision, gagne 1 relance qu'il peut utiliser immédiatement.
